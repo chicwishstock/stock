@@ -1,6 +1,7 @@
 ﻿name,sku,stock
 Contrast Stripes A-line Skirt,20140122005XL,38
-Contrast Stripes A-line Skirt,20140122005M,23
+Contrast Stripes A-line Skirt,20140122005L,38
+Contrast Stripes A-line Skirt,20140122005S,43
 Contrast Stripes A-line Skirt,20140122005XS,43
 Delicate Hand-knit Fringe Cape in Red,20140225013FREE,43
 Delicate Hand-knit Fringe Cape in Black,20140225014FREE,43
@@ -47,15 +48,12 @@ My Style Recipe Dress in White,D20170116007S,23
 Crystal Pearl Beads Starfish Earrings,20130410001,23
 Charming in Asymmetry Off-shoulder Dress in White,D20170606006L,23
 Simple Sophistication Strapless Body-con Dress in Pink,D20170606010M,38
-Love Me More Layered Tulle Skirt in Nude Pink for Bridal Showers & Weddings,B20170608009M-L,38
 A Fan of Bowknot Crop Top in White for Engagement Photos & Elegant Nights,T20170608010XL,69
 Asymmetric Beauty Off-Shoulder Dress in White,D20170819001S,23
 Asymmetric Beauty Off-Shoulder Dress in Black,D20170819002M,23
 Asymmetric Beauty Off-Shoulder Dress in Black,D20170819002S,23
 Simplified Elegance Ruffle Strapless Dress in Pink,D20170829011M,23
-Knit Your Love Cardigan in Ivory for Cozy Everyday Wear & Lazy Weekend Lounging,T20170831041S/M,43
 Nice to Knit You Chunky Cardigan in Sand,T20170923005S/M,23
-Knit Your Love Cardigan in Ivory for Cozy Everyday Wear & Lazy Weekend Lounging,T20170831041L/XL,43
 Knit Your Love Turtleneck Sweater in White for Winter Dates & Holiday Gatherings,T20171020001L/XL,43
 Knit Your Love Turtleneck Sweater in White for Winter Dates & Holiday Gatherings,T20171020001S/M,38
 Cuteness on Sleeves Chunky Cardigan in Candy Pink,T20171102009S/M,38
@@ -75,7 +73,7 @@ Knit Your Love Cardigan in Wine for Cozy Everyday Wear & Lazy Weekend Lounging,T
 Knit Your Love Cardigan in Wine for Cozy Everyday Wear & Lazy Weekend Lounging,T20171204020S/M,38
 Knit Your Love Cardigan in Lavender for Cozy Everyday Wear & Lazy Weekend Lounging,T20171204021XXL/XXXL,43
 Knit Your Love Cardigan in Lavender for Cozy Everyday Wear & Lazy Weekend Lounging,T20171204021L/XL,112
-Knit Your Love Cardigan in Lavender for Cozy Everyday Wear & Lazy Weekend Lounging,T20171204021S/M,69
+Knit Your Love Cardigan in Lavender for Cozy Everyday Wear & Lazy Weekend Lounging,T20171204021S/M,43
 Knit Your Love Cardigan in Ivory For Kids,T201712060015-6YR,69
 Knit Your Love Cardigan in Ivory For Kids,T201712060013-4YR,43
 Knit Your Love Cardigan in Ivory For Kids,T201712060012-3YR,38
@@ -205,16 +203,11 @@ Feeling of Warmth Faux Fur Longline Coat in Black for City Strolls & Snowy Getaw
 Greatest Embrace Check Midi Skirt in Pink,B181223004XXL,38
 Greatest Embrace Check Midi Skirt in Pink,B181223004S,43
 Greatest Embrace Check Midi Skirt in Pink,B181223004XS,43
-Heart and Soul Patched Knit Sweater in Navy,T20171116015S-M,26
-Heart and Soul Patched Knit Sweater in Navy,T20171116015L-XL,25
-Heart and Soul Patched Knit Sweater in White,T20171116016S-M,62
-Heart and Soul Patched Knit Sweater in White,T20171116016L-XL,69
 Sweet Companion Two-Piece Smock Top in Black,T181230007S-M,23
 Key to My Heart Hand Knit Chunky Cardigan,T190102001S-M,43
 Fancy with Bowknot Knit Top in White for Office-to-Dinner & Holidays,T190131006S-M,34
 Fancy with Bowknot Knit Top in Cream for Office-to-Dinner & Holidays,T190131007S-M,112
 Fancy with Bowknot Knit Top in Pink for Office-to-Dinner & Holidays,T190131008S-M,112
-Fancy with Bowknot Knit Top in Black for Office-to-Dinner & Holidays,T190131009S-M,47
 Timeless Favorite Chiffon Maxi Skirt in Mustard for Weddings & Resort Getaways,B190131025XL,69
 Timeless Favorite Chiffon Maxi Skirt in Mustard for Weddings & Resort Getaways,B190131025L,112
 Timeless Favorite Chiffon Maxi Skirt in Mustard for Weddings & Resort Getaways,B190131025M,43
@@ -251,9 +244,6 @@ Timeless Favorite Chiffon Maxi Skirt in Mint for Weddings & Resort Getaways,B190
 Richly Tinting Watercolor Maxi Skirt,B190402008M-L,43
 Richly Tinting Watercolor Maxi Skirt,B190402008XL-XXL,43
 Plum Blossom Watercolor Maxi Skirt in Wine,B190304007XS-S,43
-Leopard Watercolor Maxi Skirt in Brown for Vacation & Everyday Casual,B190304006XS-S,69
-Leopard Watercolor Maxi Skirt in Brown for Vacation & Everyday Casual,B190304006M-L,43
-Leopard Watercolor Maxi Skirt in Brown for Vacation & Everyday Casual,B190304006XL-XXL,23
 Flower Season Chiffon Maxi Skirt in Yellow,B180414029XS-S,43
 Flower Season Chiffon Maxi Skirt in Yellow,B180414029M-L,43
 Flower Season Chiffon Maxi Skirt in Yellow,B180414029XL-XXL,43
@@ -368,10 +358,10 @@ Knit Your Love Cardigan in Lavender For Kids,T2017121100112-18M-86cm,43
 Knit Your Love Cardigan in Lavender For Kids,T2017121100118-24M-92cm,23
 Knit Your Love Cardigan in Lavender For Kids,T201712110012-3YR-98cm,23
 Knit Your Love Cardigan in Lavender For Kids,T201712110015-6YR-116cm,43
-Classy Open Front Knit Coat in Light Tan for Office & City Outings,T191011002M-L,26
-Classy Open Front Knit Coat in Light Tan for Office & City Outings,T191011002XS-S,40
+Classy Open Front Knit Coat in Light Tan for Office & City Outings,T191011002M-L,23
+Classy Open Front Knit Coat in Light Tan for Office & City Outings,T191011002XS-S,29
 Basic Ribbed Knit Pencil Midi Skirt in Black,B191015008S-M,23
-Fancy with Bowknot Knit Top in Black for Office-to-Dinner & Holidays,T190131009L-XL,167
+Fancy with Bowknot Knit Top in Black for Office-to-Dinner & Holidays,T190131009L-XL,38
 Fancy with Bowknot Knit Top in White for Office-to-Dinner & Holidays,T190131006L-XL,43
 Glittery Peony Jacquard Maxi Skirt in Navy,B191114024XL,38
 Glittery Peony Jacquard Maxi Skirt in Navy,B191114024S,23
@@ -493,6 +483,8 @@ Ruched Long Sleeves Top in Cream,T200901014S,112
 Ruched Long Sleeves Top in Cream,T200901014M,43
 Ruched Long Sleeves Top in Cream,T200901014L,112
 Ruched Long Sleeves Top in Cream,T200901014XL,43
+Crisscross Ribbed Knit Crop Sweater in Caramel,T200903023XS-S,43
+Crisscross Ribbed Knit Crop Sweater in Caramel,T200903023M-L,43
 Spotted V-Neck Button Crop Top in Black,T200910028XS-S,38
 Spotted V-Neck Button Crop Top in Ivory,T200910029XS-S,23
 Cozy Ribbed Turtleneck Sweater in Black,T200911001L-XL,23
@@ -548,6 +540,7 @@ Stitch Floral Diamond Pom-Pom Hand Knit Cardigan,T201110027XS-S,23
 Stitch Floral Diamond Pom-Pom Hand Knit Cardigan,T201110027M-L,43
 Stitch Floral Diamond Pom-Pom Hand Knit Cardigan,T201110027XL-XXL,43
 Crocodile Faux Leather Mini Skirt in Grey,B201114017S,23
+My Secret Garden Tulle Maxi Skirt in Cream Dots for Romantic Brunches & Evening Plans,B201119005S-M,38
 Crisscross Fitted Rib Knit Top in Black,T201119015XS-S,23
 Crisscross Fitted Rib Knit Top in Wine,T201119017XS-S,38
 Can't Let Go Dots Mesh Tulle Skirt in Dusty Blue,B201126010S-M,23
@@ -745,7 +738,7 @@ Tie Waist Pleated Pad Shoulder Blazer Dress in Black,D211019009M,38
 Tie Waist Pleated Pad Shoulder Blazer Dress in Ivory,D211019010M,38
 Tie Waist Pleated Pad Shoulder Blazer Dress in Brown,D211019011S,23
 Single-Breasted Pocket Longline Coat in Black,T211019012S,23
-Fancy with Bowknot Knit Top in Black for Office-to-Dinner & Holidays,T190131009XXL-XXXL,79
+Fancy with Bowknot Knit Top in Black for Office-to-Dinner & Holidays,T190131009XXL-XXXL,29
 3D Posy Double-Layered Mesh Midi Skirt in Dusty Blue,B200620024L-XL,57
 Braid Knit Button Down Crop Cardigan in Black,T211023014S-M,23
 Braided Faux Fur Crossbody Bag in White,G211026024FREE,43
@@ -768,6 +761,7 @@ Black Grid Wool-Blend Mini Bud Skirt,B211116032XS,43
 Black Grid Wool-Blend Mini Bud Skirt,B211116032S,38
 Colorful Chunky Knit Cropped Cardigan,T211123015XS-S,23
 Color Blocked Hand-Knit Chunky Cardigan in Green,T211123016S-M,23
+Gradient Mesh Sequined Maxi Skirt in Purple,B211123023S-M,69
 Contrast Ball Decorated Faux Fur Suede Coat in Khaki,T211127001S-M,23
 Diamond Print Scarf in Ivory,G211129001FREE,23
 Simplicity Pleated Midi Skirt in Dark Green,B211130022S-M,43
@@ -793,15 +787,12 @@ Embossed Chain A-Line Knit Skirt in Grey,B211230022S-M,23
 Mock Neck Crop Sweater and Sleeveless Knit Dress Set in Cream,D211230024S-M,23
 Mock Neck Crop Sweater and Sleeveless Knit Dress Set in Camel,D211230025S-M,43
 Zip-Up Check Tweed Blazer in Black,T220104007S-M,23
-Herringbone Print Mock Neck Belted Knit Dress in Indigo,D220104014S-M,43
-Herringbone Print Mock Neck Belted Knit Dress in Black,D220104016S-M,43
+Herringbone Print Mock Neck Belted Knit Dress in Indigo,D220104014S-M,112
+Herringbone Print Mock Neck Belted Knit Dress in Black,D220104016S-M,112
 Buttoned Side Flap Collar Knit Midi Dress in Black,D220107011S-M,38
 Buttoned Side Flap Collar Knit Midi Dress in Linen,D220107012S-M,23
 Bowknot Shoulder Split Side Bodycon Knit Dress in Black,D220107014S,38
 Bowknot Shoulder Split Side Bodycon Knit Dress in Lilac,D220107015S,23
-Embroidered Red Heart Turtleneck Crop Sweater in White for Valentine’s & Weekend Brunch,T220107025XS-S,112
-Embroidered Red Heart Turtleneck Crop Sweater in White for Valentine’s & Weekend Brunch,T220107025M-L,69
-Embroidered Red Heart Turtleneck Crop Sweater in White for Valentine’s & Weekend Brunch,T220107025XL-XXL,26
 Simplicity Pleated Midi Skirt in Green,B220110019S-M,38
 Simplicity Pleated Midi Skirt in Pink,B220110021S-M,43
 Simplicity Pleated Midi Skirt in Light Blue,B220110022S-M,43
@@ -1735,7 +1726,6 @@ Wide Round Neck Rib Knit Top in Burgundy,T221104019S-M,23
 Full Diamond Butterfly Tassel Drop Earrings,G221105018ONE-SIZE,38
 Hollow Heart Double String Diamond Drop Earrings,G221105022ONE-SIZE,43
 Cute Biscuit Man Earrings in Silver,G221107005ONE-SIZE,43
-Velvet Bowknot Gold Chain Hair Clip in Black,G221107008ONE-SIZE,23
 Velvet Bowknot Pearl Diamond Scrunchie in Burgundy,G221107010ONE-SIZE,38
 Fuzzy Mohair Plaid Pattern Scarf in Lilac,G221107015ONE-SIZE,23
 Mix Color Dots Wool-Blend Crew Socks in Cream,G221107018ONE-SIZE,38
@@ -1749,7 +1739,7 @@ Feather Trim Bodycon Tube Cocktail Dress in White,D221112012XS,23
 Feather Trim Bodycon Tube Cocktail Dress in White,D221112012M,23
 Feather Trim Bodycon Tube Cocktail Dress in White,D221112012L,23
 Bowknot Brooch Button Up Crop Knit Cardigan in Red,T201231036L-XL,112
-Bowknot Brooch Button Up Crop Knit Cardigan in White,T201231035L-XL,72
+Bowknot Brooch Button Up Crop Knit Cardigan in White,T201231035L-XL,71
 Shawl Collar Fringed Edge Tweed Blazer in Pink,T221115017XS,43
 Shawl Collar Fringed Edge Tweed Blazer in Pink,T221115017S,38
 Shawl Collar Fringed Edge Tweed Blazer in Pink,T221115017M,112
@@ -1963,7 +1953,7 @@ Zipper Neck Embossed Braided Knit Crop Top in Black,T230112004S-M,23
 Zipper Neck Embossed Braided Knit Crop Top in Ivory,T230112005S-M,38
 Shimmer Mesh Pleated High Neck Top in Army Green,T230112011XS,23
 Organza Bowknot Pearl Satin Shirt in Pink,T230112015L,23
-Tender Fuzzy Heart Jacquard Knit Sweater in Ivory,T230112022S-M,38
+Tender Fuzzy Heart Jacquard Knit Sweater in Ivory,T230112022S-M,23
 Tender Fuzzy Heart Jacquard Knit Sweater in Ivory,T230112022L-XL,22
 Buttoned Belted Flare Midi Skirt in Black,B230112024XS,23
 Buttoned Belted Flare Midi Skirt in Black,B230112024M,38
@@ -2014,7 +2004,6 @@ Crisscross Off-Shoulder Cotton Top in Black,T221123007XXL,112
 Snake Print Bowknot V-Neck Crop Top,T230209006XS,23
 Bust Pocket Collared Denim Jacket in Dark Blue,T230210003XS,38
 Bust Pocket Collared Denim Jacket in Dark Blue,T230210003S,23
-3D Heart Double-Layered Mesh Maxi Skirt in Caramel,B211218025XXL-XXXL,23
 Padded Shoulder V-Neck Sleeveless Top in White,T230215007M,23
 Solid Color Underwire Bustier Crop Top in Cream,T230217003L,23
 Solid Color Underwire Bustier Crop Top in Burgundy,T230217004XS,23
@@ -2176,6 +2165,7 @@ Tie-Strap Bustier Crop Top in Lime,T230422017M,23
 Square Neck Ruched Waist Sleeveless Top in White,T230424001M,23
 Square Neck Ruched Waist Sleeveless Top in White,T230424001L,43
 Square Neck Ruched Waist Sleeveless Top in White,T230424001XL,69
+Gradient Mesh Sequined Maxi Skirt in Purple,B211123023L-XL,43
 Cutout Back Floral Bubble Sleeve Frilling Dress in Blush,D230425014S-M,23
 Dots Full Ruffled Tulle Skirt in Mauve,B230428028S-M,43
 Dots Full Ruffled Tulle Skirt in Mauve,B230428028L-XL,38
@@ -2193,7 +2183,6 @@ Shimmer Sequins Embroidered Mesh Tulle Pleated Skirt,B200123027XXS-XS,23
 3D Posy Double-Layered Mesh Midi Skirt in Dusty Blue,B200620024XXS-XS,112
 Knit Your Love Cardigan in Lavender for Cozy Everyday Wear & Lazy Weekend Lounging,T20171204021XXS/XS,112
 Knit Your Love Cardigan in Pink for Cozy Everyday Wear & Lazy Weekend Lounging,T20171204019XXS/XS,38
-Love Me More Layered Tulle Skirt in Nude Pink for Bridal Showers & Weddings,B20170608009XL-XXL,26
 Key to My Heart Hand Knit Chunky Cardigan in Navy for Valentine’s Dates & Coffee Runs,T230110020XXS-XS,43
 Key to My Heart Hand Knit Chunky Cardigan,T190102001XXS-XS,43
 Bicolor Ribbed Knit Oversized Sweater and Pencil Skirt Set in Black,D221203014L-XL,43
@@ -2203,7 +2192,7 @@ Cuteness on Sleeves Chunky Cardigan in Caramel,T180717021XXS-XS,43
 Cuteness on Sleeves Chunky Cardigan in White,T20171124001XXS/XS,38
 Cuteness on Sleeves Chunky Cardigan in Brown,T20171102011XXS/XS,43
 Cuteness on Sleeves Chunky Cardigan in Black,T20171102010XXS/XS,43
-Cuteness on Sleeves Chunky Cardigan in Candy Pink,T20171102009XXS/XS,43
+Cuteness on Sleeves Chunky Cardigan in Candy Pink,T20171102009XXS/XS,38
 Knit Your Love V-Neck Sweater in Tan,T180823015XXS-XS,43
 Knit Your Love V-Neck Sweater in Lavender,T180823014XXS-XS,43
 Knit Your Love V-Neck Sweater in Pink,T180823013XXS-XS,43
@@ -2368,7 +2357,9 @@ Hollow Out Metal Heart Earrings in Gold,G230623012ONE-SIZE,43
 Golden Twisted Interlocking Earrings,G230623014ONE-SIZE,43
 Pearly C-Shape Lemon Drop Earrings,G230623021ONE-SIZE,23
 Side Pleated Tulip Midi Skirt in Black,B230624001S,23
-Golden Button Cross Waist Straight-Leg Pants in Black,B230624014M,23
+Golden Button Cross Waist Straight-Leg Pants in Black,B230624014XS,38
+Golden Button Cross Waist Straight-Leg Pants in Black,B230624014S,38
+Golden Button Cross Waist Straight-Leg Pants in Black,B230624014M,43
 Golden Button Cross Waist Straight-Leg Pants in White,B230624015XS,23
 Golden Button Cross Waist Straight-Leg Pants in White,B230624015S,38
 Golden Button Cross Waist Straight-Leg Pants in White,B230624015M,43
@@ -2433,7 +2424,6 @@ One-Shoulder Leaf Sequined Mermaid Gown in Apricot,D230710027M,38
 One-Shoulder Leaf Sequined Mermaid Gown in Apricot,D230710027L,23
 Crisscross Lace-Up Back Satin Dress in Sand,D230715010XS,23
 Paisley Printed Belted Tiered Chiffon Dress in Red,D230715011S-M,23
-Paisley Printed Belted Tiered Chiffon Dress in Yellow,D230715013S-M,23
 My Secret Garden Tulle Maxi Skirt in Cream Dots for Romantic Brunches & Evening Plans,B201119005L-XL,38
 Double Straps Satin Cami Dress in Lime,D230718029XS,23
 Twist Detail One Shoulder Sleeveless Top in Black,T230720003S,23
@@ -2578,7 +2568,7 @@ Alluring Animal Print Long-Sleeve Chiffon Maxi Dress,D230918014S,43
 Alluring Animal Print Long-Sleeve Chiffon Maxi Dress,D230918014M,23
 Alluring Animal Print Long-Sleeve Chiffon Maxi Dress,D230918014L,43
 Alluring Animal Print Long-Sleeve Chiffon Maxi Dress,D230918014XL,43
-Sleek Side Pockets Pleated A-Line Midi Skirt in Coral,B230916004XXL,23
+Sleek Side Pockets Pleated A-Line Midi Skirt in Coral,B230916004XXL,43
 Paris Print Round Neck Long Sleeves Top,T230921003XS-S,43
 Frayed Edge Sleeveless Knit Top in Grey,T230921009S-M,23
 Cross Waist Pleated Straight-Leg Pants in Smoke,B230921022XS,23
@@ -2650,7 +2640,7 @@ Christmas Vibe Jacquard Crew Socks in Red,G231013010ONE-SIZE,38
 Two-Tone Rhinestone Beaded Headband in Orange,G231013013ONE-SIZE,38
 Knotted Rhinestone Beaded Headband in Bicolor,G231013014ONE-SIZE,23
 Knotted Rhinestone Beaded Headband in Green,G231013016ONE-SIZE,43
-Biscuitman Full Rhinestone Earrings,G231013019ONE-SIZE,43
+Biscuitman Full Rhinestone Earrings,G231013019ONE-SIZE,38
 Chocolate Biscuitman Rhinestone Earrings,G231013027ONE-SIZE,23
 Festive Bell Multi Rhinestone Earrings,G231013028ONE-SIZE,43
 Christmas Tree Starry Earrings in Cream,G231013030ONE-SIZE,43
@@ -2712,12 +2702,11 @@ Braid Pattern Buttoned Knit Cardigan in Brown,T231026012S-M,23
 Braid Pattern Buttoned Knit Cardigan in Blue,T231026013L-XL,23
 Gentle Pleats Side Pockets Straight-Leg Pants in Black,B231017002L,38
 Fancy with Bowknot Knit Top in Burgundy for Office-to-Dinner & Holidays,T231027011XXS-XS,76
-Fancy with Bowknot Knit Top in Burgundy for Office-to-Dinner & Holidays,T231027011L-XL,129
+Fancy with Bowknot Knit Top in Burgundy for Office-to-Dinner & Holidays,T231027011L-XL,128
 Fancy with Bowknot Knit Top in Burgundy for Office-to-Dinner & Holidays,T231027011XXL-XXXL,51
 Pastel V-Neck Patch Pocket Knit Cardigan in Ivory,T231027014S-M,43
 Solid Color Fuzzy Bucket Hat in Cream,G231028001ONE-SIZE,23
 Ombre Unicorn Bucket Hat,G231028012ONE-SIZE,23
-Tie-Waist Knit Cardigan and Pants Set in Green,D231031019S-M,23
 Radiant Sequin Faux-Wrap Split Maxi Gown in Black,D231101001L,23
 Radiant Sequin Faux-Wrap Split Maxi Gown in Silver,D231101003L,23
 Radiant Sequin Faux-Wrap Split Maxi Gown in Dark Green,D231101004S,23
@@ -2795,6 +2784,7 @@ Two-Tone Striped Sleeves Chunky Hand Knit Sweater in Green,T231109023L-XL,43
 Two-Tone Striped Sleeves Chunky Hand Knit Sweater in Red,T231109024S-M,23
 Two-Tone Striped Sleeves Chunky Hand Knit Sweater in Red,T231109024L-XL,43
 Festive Striped Chunky Hand Knit Sweater,T231109025L-XL,23
+Solid Color A-Line Knit Midi Skirt in Dark Green,B231111015S-M,38
 Glitter Velvet Rose Mesh Tulle Midi Skirt in Light Tan,B231115006L-XL,43
 Basic Soft Faux Leather A-Line Skirt in Olive,B231115010S-M,38
 Crisscross Full Ribbed Knit Top in Mauve,T231115024S-M,23
@@ -2838,7 +2828,7 @@ Rose Print Faux-Wrap Velvet Midi Dress,D231121022S,38
 Rose Print Faux-Wrap Velvet Midi Dress,D231121022M,23
 Wide Lapel Tie Waist Longline Knit Cardigan in Smoke,T231123004S-M,23
 Merry Turtleneck Batwing Sleeve Knit Sweater in Red,T231123023L-XL,112
-Merry Turtleneck Batwing Sleeve Knit Sweater in Hot Pink,T231123024S-M,23
+Merry Turtleneck Batwing Sleeve Knit Sweater in Hot Pink,T231123024S-M,38
 Merry Turtleneck Batwing Sleeve Knit Sweater in Pink,T231123025S-M,43
 Merry Turtleneck Batwing Sleeve Knit Sweater in Pink,T231123025L-XL,69
 Animal Family Cartoon Print Sweatshirt,T231106009Green XS-S,23
@@ -2847,8 +2837,6 @@ Feather Trim Mesh Spliced Velvet Top in Cream,T231125017S,23
 Button Embellished Square Neck Knit Top in Cream,T231125020S-M,23
 Button Embellished Square Neck Knit Top in Red,T231125022S-M,43
 Button Embellished Square Neck Knit Top in Red,T231125022L-XL,43
-Romantic 3D Heart Knit Cardigan in White,T231125034S-M,23
-Romantic 3D Heart Knit Cardigan in White,T231125034L-XL,69
 Mesmerizing Sequin Faux-Wrap Flutter Sleeves Gown,D231127003M,23
 Darling Sequin Faux-Wrap High Slit Gown in Black,D231127004S,38
 Darling Sequin Faux-Wrap High Slit Gown in Cream,D231127005S,23
@@ -2881,7 +2869,6 @@ Tie-Shoulder High Slit Maxi Gown in Black,D231128009S,38
 Pearl Neckline Glam Satin Top in Cream,T231129003L,38
 Ruffle Tie-Bow Wool-Blend Buttoned Top in Camel,T231129011S-M,23
 Ruffle Tie-Bow Wool-Blend Buttoned Top in Burgundy,T231129013S-M,23
-Knit Your Love Turtleneck Sweater in Red for Winter Dates & Holiday Gatherings,T231129014XXS-XS,43
 Cross V-Neck Long Sleeves Top in Black,T231201031XS,43
 Cross V-Neck Long Sleeves Top in Black,T231201031S,112
 Cross V-Neck Long Sleeves Top in Black,T231201031XL,43
@@ -3540,7 +3527,7 @@ Apple Delight Long Sleeves Knit Sweater in Navy,T240727026S-M,38
 Pumpkin Delight Long Sleeves Knit Sweater in Green Halloween Costumes,T240727027L-XL,23
 Pumpkin Delight Long Sleeves Knit Sweater in Brown Halloween Costumes,T240727028S-M,38
 Pumpkin Delight Long Sleeves Knit Sweater in Brown Halloween Costumes,T240727028L-XL,38
-Maple Leaf Long Sleeves Oversized Knit Sweater in Ivory,T240727029S-M,38
+Maple Leaf Long Sleeves Oversized Knit Sweater in Ivory,T240727029S-M,43
 Maple Leaf Long Sleeves Oversized Knit Sweater in Ivory,T240727029L-XL,43
 Maple Leaf Long Sleeves Oversized Knit Sweater in Green,T240727030S-M,43
 Maple Leaf Long Sleeves Oversized Knit Sweater in Green,T240727030L-XL,43
@@ -3573,7 +3560,7 @@ Urban Chic Faux Leather Drawstring Shorts in Black,B240813010M,23
 Buttoned Hem Ribbed Knit Pants in Grey,B240813013S-M,43
 Diamond Pattern Hollow Fuzzy Knit Sweater in Cream,T240813017S-M,38
 Toasty Patch Pockets Buttoned Knit Cardigan in Baby Blue,T240813020S-M,38
-Side Knot Ruched Long-Sleeve Knit Top in Black for Office & Everyday Wear,T240813027S-M,163
+Side Knot Ruched Long-Sleeve Knit Top in Black for Office & Everyday Wear,T240813027S-M,166
 Side Knot Ruched Long-Sleeve Knit Top in Black for Office & Everyday Wear,T240813027L-XL,33
 Fuzzy Mix-Knit Mock Neck Sleeveless Top in Grey,T240815009S-M,43
 Fuzzy Mix-Knit Mock Neck Sleeveless Top in Oatmeal,T240815010S-M,23
@@ -3598,7 +3585,7 @@ Bow-Tie Embellished Cap Sleeve Top in Burgundy,T240817014L,43
 Bow-Tie Embellished Cap Sleeve Top in Burgundy,T240817014XL,43
 Bow-Tie Embellished Cap Sleeve Top in Burgundy,T240817014XXL,43
 Plaid Melody Side Pocket Midi Skirt,B240817024XL,23
-Cheerful Daisy Field Jacquard Pleated Midi Skirt in Black for Weekend Outings & Garden Parties,B240817026XXL,43
+Cheerful Daisy Field Jacquard Pleated Midi Skirt in Black for Weekend Outings & Garden Parties,B240817026XXL,38
 On-Duty Faux Leather Drawstring Shift Skirt in Black,B240820002S,38
 On-Duty Faux Leather Drawstring Shift Skirt in Chocolate,B240820003S,38
 Chain-Embellished Pleated Palazzo Pants in Black,B240820006XS,38
@@ -3746,7 +3733,7 @@ Fancy Rhinestone Overlay Clutch in Silver,G240929031ONE-SIZE,43
 Solid Color Pearly Button Knit Cardigan in Mint,T241004004S-M,23
 Floral Diamond Pom-Pom Ribbed Knit Sweater in Cream,T241004008S-M,43
 Floral Diamond Pom-Pom Ribbed Knit Sweater in Taupe,T241004009S-M,38
-Floral Diamond Pom-Pom Ribbed Knit Sweater in Grey,T241004010S-M,38
+Floral Diamond Pom-Pom Ribbed Knit Sweater in Grey,T241004010S-M,23
 Nordic Charm Fair Isle Knit Sweater in Grey,T241004013S-M,43
 Reversible Charm Open-Front Poncho in Smoke,G241005008ONE-SIZE,23
 Reversible Charm Open-Front Poncho in Pumpkin,G241005009ONE-SIZE,23
@@ -3756,8 +3743,8 @@ Classic Tartan Fringed Hem Poncho in Teal,G241005014ONE-SIZE,23
 Decorative Pocket Pleated Knit Mini Skirt in Red,B241008020S-M,43
 Rose Brooch Chain Belt Pleats Mini Skirt in Brown,B241008024M,23
 Rose Brooch Chain Belt Pleats Mini Skirt in Black,B241008025M,23
-Whimsical Flowers Embroidered Mesh Tulle Midi Skirt in Camel for Garden Parties & Bridal Showers,B241008029S-M,181
-Whimsical Flowers Embroidered Mesh Tulle Midi Skirt in Camel for Garden Parties & Bridal Showers,B241008029L-XL,157
+Whimsical Flowers Embroidered Mesh Tulle Midi Skirt in Camel for Garden Parties & Bridal Showers,B241008029S-M,136
+Whimsical Flowers Embroidered Mesh Tulle Midi Skirt in Camel for Garden Parties & Bridal Showers,B241008029L-XL,137
 Allure in Motion Elastic Waist Pleats Palazzo Pants in Burgundy,B241010014S,23
 Allure in Motion Elastic Waist Pleats Palazzo Pants in Burgundy,B241010014M,23
 Detachable Tie-Neck Golden Button Knit Coat in Light Yellow,T241010015S-M,38
@@ -3876,7 +3863,7 @@ Colorful Pom-Pom Wavy Buttoned Patch Pocket Knit Cardigan in Oatmeal,T241026028S
 Colorful Pom-Pom Wavy Buttoned Patch Pocket Knit Cardigan in Oatmeal,T241026028L-XL,23
 Bowknot Split Sleeve Button Down Cropped Cardigan in Ivory,T241026036S-M,23
 Bowknot Split Sleeve Button Down Cropped Cardigan in Ivory,T241026036L-XL,23
-Golden Button Patch Pocket Knit Cardigan and Pants Set in Red,D241026040S-M,38
+Golden Button Patch Pocket Knit Cardigan and Pants Set in Red,D241026040S-M,23
 Faux Leather Fake Flap Pocket Stud Button Jacket in Brown,T241029007S,23
 Winter Essentials Hooded Zip-Up Knit Cardigan in Blue,T241029016S-M,43
 Winter Essentials Hooded Zip-Up Knit Cardigan in Orange,T241029018S-M,23
@@ -3914,14 +3901,16 @@ Classic Simplicity A-Line Midi Skirt in Red,B241102007M,43
 Classic Simplicity A-Line Midi Skirt in Red,B241102007L,43
 Classic Simplicity A-Line Midi Skirt in Red,B241102007XL,43
 Classic Simplicity A-Line Midi Skirt in Red,B241102007XXL,69
-Shimmer Candy Cane Mesh Tulle Midi Skirt in Black,B241102010S-M,36
-Shimmer Candy Cane Mesh Tulle Midi Skirt in Black,B241102010L-XL,30
+Shimmer Candy Cane Mesh Tulle Midi Skirt in Black,B241102010S-M,38
+Shimmer Candy Cane Mesh Tulle Midi Skirt in Black,B241102010L-XL,31
 Shimmer Candy Cane Mesh Tulle Midi Skirt in Pink,B241102012L-XL,78
 Festive Plaid Turtleneck Knit Poncho in Green,T241102013S-M,23
 Festive Plaid Turtleneck Knit Poncho in Red,T241102014S-M,23
+Golden Button Wrapped Knit Cape in Cream,T241102015S-M,23
+Golden Button Wrapped Knit Cape in Red,T241102017S-M,23
 Velvet Bowknot Floral Embroidery Sheer Mesh Top,T241102023S,23
 Velvet Bowknot Floral Embroidery Sheer Mesh Top,T241102023M,23
-Organza Bowknot Neckline Knit Top in Cream,T241102024L-XL,35
+Organza Bowknot Neckline Knit Top in Cream,T241102024L-XL,43
 Organza Bowknot Neckline Knit Top in Dusty Pink,T241102025S-M,32
 Organza Bowknot Neckline Knit Top in Dusty Pink,T241102025L-XL,27
 Tender Touch Crochet Trim Mock Neck Top in Black,T241102031XS,23
@@ -3941,7 +3930,7 @@ Front Flap Pockets Mermaid Denim Midi Skirt in Ivory,B241105025M,23
 Merry Gingerbread Man Mesh Tulle Midi Skirt,B241105032S-M,43
 Merry Gingerbread Man Mesh Tulle Midi Skirt,B241105032L-XL,43
 Fluffy Open Front Hooded Longline Knit Cardigan in Black,T241107010S-M,23
-Fluffy V-Neck Knit Sweater in White,T241107012S-M,112
+Fluffy V-Neck Knit Sweater in White,T241107012S-M,69
 Fluffy V-Neck Knit Sweater in Light Pink,T241107013S-M,69
 Effortless Charm Flap Pocket Zipper Mini Skirt in Brown,B241107023XS,23
 Patch Pocket Open Front Knit Coat in Tan,T241108002M-L,23
@@ -3986,7 +3975,7 @@ Cascade Ruffle Split Front Sleek Gown in Burgundy,D241118024XS,23
 Cascade Ruffle Split Front Sleek Gown in Burgundy,D241118024S,23
 Choker Neck Lace Panel Fuzzy Knit Top in Black,T241121002S-M,23
 Side Bowknot Full Lace Top in Black,T241121006S,23
-Turtleneck Gigot Sleeve Knit Top in Burgundy,T241121008S-M,112
+Turtleneck Gigot Sleeve Knit Top in Burgundy,T241121008S-M,21
 Turtleneck Gigot Sleeve Knit Top in Burgundy,T241121008L-XL,25
 Rose Petal Embellished Mesh Maxi Skirt in Black,B241121023S,43
 Rose Petal Embellished Mesh Maxi Skirt in Apricot,B241121025XS,23
@@ -4001,7 +3990,9 @@ Bubbly Animal Button Down Ribbed Wool Cardigan in Ivory,T241123024S-M,43
 Bubbly Animal Button Down Ribbed Wool Cardigan in Smoke,T241123025S-M,23
 Heart Button Bowknot Ribbed Knit Top in Burgundy,T241126019S-M,27
 Double-Layered Mesh Spliced Fitted Top in Black,T241126022XS,23
+Double-Layered Mesh Spliced Fitted Top in Black,T241126022M,38
 Double-Layered Mesh Spliced Fitted Top in Black,T241126022XL,38
+Double-Layered Mesh Spliced Fitted Top in Black,T241126022XXL,38
 Double-Layered Mesh Spliced Fitted Top in Green,T241126024S,43
 Double-Layered Mesh Spliced Fitted Top in Green,T241126024L,38
 Flickering Plaid Mini Bud Skirt in Red,B241126029L,43
@@ -4275,7 +4266,7 @@ Four-Leaf Clover Earrings in Hot Pink,G250215008ONE-SIZE,38
 Elegant Pearl Golden Hoop Earrings,G250215013ONE-SIZE,43
 Boho Knot Woven Straw Belt,G250215023ONE-SIZE,69
 Dive into Elegance Lace Panelled Sleeveless Dress in White,D250219012S,43
-Dive into Elegance Lace Panelled Sleeveless Dress in White,D250219012M,43
+Dive into Elegance Lace Panelled Sleeveless Dress in White,D250219012M,38
 Dive into Elegance Lace Panelled Sleeveless Dress in White,D250219012L,43
 Dive into Elegance Lace Panelled Sleeveless Dress in Baby Blue for Beach Getaways & Garden Parties,D250219013XS,69
 Dive into Elegance Lace Panelled Sleeveless Dress in Baby Blue for Beach Getaways & Garden Parties,D250219013S,43
@@ -4564,7 +4555,7 @@ Solid Color Floral Applique Rhinestone Bra Top in Black,T250506037XS,23
 Solid Color Floral Applique Rhinestone Bra Top in Black,T250506037S,23
 Solid Color Floral Applique Rhinestone Bra Top in Light Blue,T250506039S,23
 Solid Color Floral Applique Rhinestone Bra Top in Light Blue,T250506039M,23
-Whimsical Flowers Embroidered Mesh Tulle Midi Skirt in Camel for Garden Parties & Bridal Showers,B241008029XXL-XXXL,23
+Whimsical Flowers Embroidered Mesh Tulle Midi Skirt in Camel for Garden Parties & Bridal Showers,B241008029XXL-XXXL,43
 Tapework Lace Paisley Printed Sleeveless Top and Pants Set in Green,D250508002S,23
 Tapework Lace Paisley Printed Sleeveless Top and Pants Set in White,D250508004M,23
 Tapework Lace Paisley Printed Sleeveless Top and Pants Set in White,D250508004XL,23
@@ -4853,9 +4844,10 @@ Off-Shoulder Sheen Satin Bustier Top in Red,T250710007M,23
 Off-Shoulder Sheen Satin Bustier Top in Apricot,T250710008XL,23
 Midnight Charm Golden Stars Bustier Top,T250710009XS,38
 Midnight Charm Golden Stars Bustier Top,T250710009S,23
-Floral Lace Corset Mesh Bra Top in Black,T250710011XS,43
-Floral Lace Corset Mesh Bra Top in Black,T250710011S,69
-Floral Lace Corset Mesh Bra Top in Black,T250710011M,112
+Floral Lace Corset Mesh Bra Top in White,T250710010M,23
+Floral Lace Corset Mesh Bra Top in Black,T250710011XS,69
+Floral Lace Corset Mesh Bra Top in Black,T250710011S,31
+Floral Lace Corset Mesh Bra Top in Black,T250710011M,27
 3D Organza Floral Pearl Decor Bra Top,T250710012M,23
 3D Organza Floral Pearl Decor Bra Top,T250710012L,23
 Rhinestone Embellished Corset Push-Up Bra Top in Apricot,T250710014L,38
@@ -5186,7 +5178,7 @@ Sumptuous Sequins Tweed Mini Bud Skirt in Black,B251016017XS,23
 Sumptuous Sequins Tweed Mini Bud Skirt in Black,B251016017M,38
 Retro-Inspired Suede Pleated Midi Skirt in Camel,B251016021L-XL,43
 Sculpted Metal Flower Leather Slim Belt in Silver,G251016024ONE-SIZE,43
-Fanciful Velvet Heart Pattern Mesh Spliced Top,T251018017M,38
+Fanciful Velvet Heart Pattern Mesh Spliced Top,T251018017M,43
 Discreet Elegance Collared Tie-Waist Buttoned Coat in Burgundy,T251018002XL,23
 Effortlessly Sleek Peak Lapel Longline Coat in Camel,T251018005L,23
 Perennial Charm Welt Pockets Buttoned Blazer in Sand,T251018009S,23
@@ -5209,6 +5201,7 @@ Greatest Embrace Check Midi Skirt in Light Pink,B251018033XS,38
 Greatest Embrace Check Midi Skirt in Light Pink,B251018033XXL,43
 V-Neck Lace Trim Bell Sleeve Knit Top in Black,T251011026S,43
 V-Neck Lace Trim Bell Sleeve Knit Top in Black,T251011026M,43
+V-Neck Lace Trim Bell Sleeve Knit Top in Black,T251011026L,38
 Victorian Elegance Cutwork Lace Maxi Dress in Black for Gala Dinners & Wedding Guest Looks,D241022006XS,43
 Victorian Elegance Cutwork Lace Maxi Dress in Black for Gala Dinners & Wedding Guest Looks,D241022006XL,43
 Victorian Elegance Cutwork Lace Maxi Dress in Black for Gala Dinners & Wedding Guest Looks,D241022006XXL,43
@@ -5221,7 +5214,7 @@ Botanical Mesh Mock Neck Semi-Sheer Top in Black,T251023007S,23
 Botanical Mesh Mock Neck Semi-Sheer Top in Plum,T251023008L,23
 Crisscross Ribbed Knit Crop Sweater in Red,T251023010XS-S,43
 Crisscross Ribbed Knit Crop Sweater in Red,T251023010M-L,43
-Crisscross Ribbed Knit Crop Sweater in Dusty Pink,T251023011XS-S,23
+Crisscross Ribbed Knit Crop Sweater in Dusty Pink,T251023011XS-S,43
 Crisscross Ribbed Knit Crop Sweater in Dusty Pink,T251023011M-L,43
 Crisscross Ribbed Knit Crop Sweater in Grey,T251023014M-L,23
 Striped Ribbon Side Pockets Wide-Leg Pants in White,B251025001XS,23
@@ -5230,7 +5223,7 @@ Minimal Urbanity Plaid Mini Bud Skirt in Brown,B251025004S,23
 Reversible Gathered Pleats Tiered Tulle Maxi Skirt in Cream,B251025007XS-S,23
 Reversible Gathered Pleats Tiered Tulle Maxi Skirt in Cream,B251025007M-L,23
 Reversible Gathered Pleats Tiered Tulle Maxi Skirt in TaupeSoft Gathered Pleats Tulle Maxi Skirt in Taupe,B251025008XS-S,38
-Gilded Glow Sequin Embellished Mesh Tulle Midi Skirt for Weddings & Cocktail Parties,B251025009S-M,34
+Gilded Glow Sequin Embellished Mesh Tulle Midi Skirt for Weddings & Cocktail Parties,B251025009S-M,43
 Enamel Crest Buttoned Fuzzy Knit Coat with Tassel Scarf in Ivory,T251025011S-M,43
 Enamel Crest Buttoned Fuzzy Knit Coat with Tassel Scarf in Grey,T251025012S-M,38
 Roomy Ribbed Batwing Sleeve Open-Front Longline Cardigan in Chocolate,T251025014S-M,23
@@ -5262,15 +5255,17 @@ Butterfly Lace Cutout Back Long Sleeve Top in Dark Green,T251030006S,43
 Butterfly Lace Cutout Back Long Sleeve Top in Dark Green,T251030006L,23
 Butterfly Lace Cutout Back Long Sleeve Top in Dark Green,T251030006XXL,23
 Butterfly Lace Cutout Back Long Sleeve Top in Burgundy,T251030007XL,23
-Asymmetrical Ring Detail One-Shoulder Fitted Top in Black,T251030008S,38
+Asymmetrical Ring Detail One-Shoulder Fitted Top in Black,T251030008S,23
 Asymmetrical Ring Detail One-Shoulder Fitted Top in Black,T251030008L,23
 Asymmetrical Ring Detail One-Shoulder Fitted Top in Black,T251030008XL,23
 Asymmetrical Ring Detail One-Shoulder Fitted Top in Red,T251030010S,23
 Asymmetrical Ring Detail One-Shoulder Fitted Top in Red,T251030010M,38
 Asymmetrical Ring Detail One-Shoulder Fitted Top in Red,T251030010L,38
 Asymmetrical Ring Detail One-Shoulder Fitted Top in Red,T251030010XL,23
+Contrast Striped Cutout Back Bow Knit Sweater,T251030012M,43
 Contrast Striped Cutout Back Bow Knit Sweater,T251030012L,38
-Contrast Double Bow Open Back Ribbed Knit Sweater in Red for Festive Nights & Sweet Celebrations,T251030013S,164
+Contrast Striped Cutout Back Bow Knit Sweater,T251030012XL,38
+Contrast Double Bow Open Back Ribbed Knit Sweater in Red for Festive Nights & Sweet Celebrations,T251030013S,166
 Contrast Double Bow Open Back Ribbed Knit Sweater in Red for Festive Nights & Sweet Celebrations,T251030013M,197
 Contrast Double Bow Open Back Ribbed Knit Sweater in Red for Festive Nights & Sweet Celebrations,T251030013L,206
 Contrast Double Bow Open Back Ribbed Knit Sweater in Red for Festive Nights & Sweet Celebrations,T251030013XL,146
@@ -5278,7 +5273,6 @@ Contrast Double Bow Open Back Ribbed Knit Sweater in White,T251030014S,43
 Contrast Double Bow Open Back Ribbed Knit Sweater in White,T251030014L,69
 Contrast Double Bow Open Back Ribbed Knit Sweater in White,T251030014XL,33
 Asymmetrical Ring Detail One-Shoulder Fitted Top in Red,T251030010XXL,23
-Contrast Color Wavy Textured Hollow Out Knit Sweater in Green,T251104005S-M,23
 Faux Fur Cuffs Bow-Tie Button Knit Cape Coat in White,T251104014S-M,43
 Nordic Snowflake Open Front Knit Cardigan in Grey,T251104017XS-S,23
 Nordic Snowflake Open Front Knit Cardigan in Ivory,T251104018XS-S,43
@@ -5296,7 +5290,7 @@ Polished Playfulness Tweed Mini Bud Skirt in Black,B251106004XS,23
 Polished Playfulness Tweed Mini Bud Skirt in Black,B251106004M,23
 Golden Buttons Black Grid Tweed Mini Skirt,B251106007S,23
 Artistic 3D Floral Self-Tie Bowknot Knit Cardigan in White,T251106013S-M,23
-Wrap V-Neck Tie-Waist Fuzzy Knit Top in Black,T251107001L-XL,29
+Wrap V-Neck Tie-Waist Fuzzy Knit Top in Black,T251107001L-XL,30
 Baggy Fuzzy Hearts Knit Sweater in Ivory,T251107004S-M,38
 Baggy Fuzzy Hearts Knit Sweater in Ivory,T251107004L-XL,23
 Heart Sequin Bowknot Embellished Knit Sweater in Ivory,T251107005S-M,23
@@ -5325,7 +5319,7 @@ Beaded Tassel Bowknot Cascade Ruffle Chiffon Maxi Dress in Blue,D251108011XS,23
 Beaded Tassel Bowknot Cascade Ruffle Chiffon Maxi Dress in Blue,D251108011M,23
 Beaded Tassel Bowknot Cascade Ruffle Chiffon Maxi Dress in Blue,D251108011L,38
 Pearl Button Bell Cuffs Ruffle Maxi Dress in Moss Green,D251108014M,23
-Gala Brilliance Rhinestones Pearl Clutch in Champagne,G251108021ONE-SIZE,48
+Gala Brilliance Rhinestones Pearl Clutch in Champagne,G251108021ONE-SIZE,49
 Gala Brilliance Rhinestones Pearl Clutch in Silver,G251108022ONE-SIZE,43
 Pearl Symphony Tassel Rhinestone Clutch in Silver,G251108026ONE-SIZE,43
 Starlit Full Rhinestone Bowknot Bag in Silver,G251108029ONE-SIZE,23
@@ -5355,7 +5349,7 @@ Full Rhinestone Bow Shape Dangle Earrings in Silver,G251108066ONE-SIZE,43
 Full Rhinestone Bow Shape Dangle Earrings in Black,G251108067ONE-SIZE,69
 Spiral Statement Rhinestone Hoop Earrings in Gold,G251108068ONE-SIZE,43
 Spiral Statement Rhinestone Hoop Earrings in Silver,G251108069ONE-SIZE,69
-Colorful Rhinestone Hollow Heart Stud Earrings in Gold,G251108072ONE-SIZE,38
+Colorful Rhinestone Hollow Heart Stud Earrings in Gold,G251108072ONE-SIZE,23
 Colorful Rhinestone Hollow Heart Stud Earrings in Silver,G251108073ONE-SIZE,43
 Textured C-Shape Rhinestone Earrings,G251108074ONE-SIZE,43
 Leaf Teardrop Rhinestone Dangle Earrings in Gold,G251108075ONE-SIZE,69
@@ -5452,11 +5446,11 @@ Rose Cuff Cross Drape Neck Knit Top in Red,T251120023M-L,69
 3D Red Rose Puff Sleeve Buttoned Chunky Knit Cardigan in Black,T251122002L-XL,38
 3D Red Rose Puff Sleeve Buttoned Chunky Knit Cardigan in Cream,T251122003L-XL,23
 Turtleneck Asymmetric Hem Batwing Sleeve Ribbed Knit Sweater,T251122006M-L,43
+Stately Double-Breasted Collar Knit Cape Coat in Red,T251122008S-M,38
 Fitted Tie Neck Lace Panel Knit Dress in Black,D251122014S-M,23
 Fitted Tie Neck Lace Panel Knit Dress in Ivory,D251122015S-M,38
 Fitted Tie Neck Lace Panel Knit Dress in Pumpkin,D251122016S-M,43
 Resplendent Floral Sequin Button Knit Cardigan in Chocolate,T251125001S-M,23
-Back Bow Detail Puff Sleeve Waffle Knit Sweater in Grey for Romantic Dates & Holiday Gatherings,T251125011XS-S,69
 Mock Neck Elbow Sleeve Velvet Fitted Top in Burgundy,T251125014S,23
 Mock Neck Elbow Sleeve Velvet Fitted Top in Teal,T251125015S,23
 Ladylike Grace Pleated Sheen Maxi Skirt in Black,B251125018S-M,23
@@ -5477,6 +5471,7 @@ Urban Tenderness Ruffled Hem Knit Maxi Skirt in Cream,B251128007S-M,23
 Velvet Ribbon Metallic Thread Knit Top in Ivory,T251128019S-M,23
 3D Floral Hollow-Out Sequin Mix-Knitted Sweater,T251128023XS-S,38
 3D Floral Hollow-Out Sequin Mix-Knitted Sweater,T251128023M-L,23
+Faux-Fur Collar Tie-Waist Bowknot Hooded Knit Cape Coat in Ivory,T251128030S-M,43
 Faux-Fur Collar Tie-Waist Bowknot Hooded Knit Cape Coat in Pink,T251128031S-M,38
 Asymmetric Neckline Lace-Up Back Knit Top in Black,T251128032XS-S,43
 Asymmetric Neckline Lace-Up Back Knit Top in Ivory,T251128033XS-S,43
@@ -5493,8 +5488,10 @@ Rhinestone Trim Velvet Wide Headband in Black,G251129020ONE-SIZE,23
 Festive Christmas-Themed Ribbon-Bow Beret,G251129023ONE-SIZE,23
 Versatile Plaid Reversible Tassel Scarf,G251129026ONE-SIZE,43
 Multi-Tone Tartan Tassel Hem Scarf,G251129028ONE-SIZE,23
+Heritage Tartan Fringe Hem Scarf in Red,G251129029ONE-SIZE,38
 Heritage Tartan Fringe Hem Scarf in Hot Pink,G251129030ONE-SIZE,23
 Warmth-Boosting Tartan Fringed Scarf in Red,G251129032ONE-SIZE,38
+Warmth-Boosting Tartan Fringed Scarf in Navy,G251129033ONE-SIZE,38
 Sherpa-Trimmed Bowknot Decor Faux Suede Tote Bag in Candy Pink,G251129034ONE-SIZE,23
 3D Flower Pearl Accents Clutch in Pink,G251129041ONE-SIZE,38
 3D Flower Pearl Accents Clutch in Burgundy,G251129042ONE-SIZE,38
@@ -5505,7 +5502,7 @@ Fairytale Christmas Tree Jacquard Buttoned Knit Cardigan,T251202019XS-S,23
 Fairytale Christmas Tree Jacquard Buttoned Knit Cardigan,T251202019XL-XXL,43
 Cross Rose Embossed Jacquard Dress in Red for Gala Dinners & Wedding Guest Looks,D251204001XS,69
 Cross Rose Embossed Jacquard Dress in Red for Gala Dinners & Wedding Guest Looks,D251204001S,69
-Cross Rose Embossed Jacquard Dress in Red for Gala Dinners & Wedding Guest Looks,D251204001M,43
+Cross Rose Embossed Jacquard Dress in Red for Gala Dinners & Wedding Guest Looks,D251204001M,69
 Cross Rose Embossed Jacquard Dress in Red for Gala Dinners & Wedding Guest Looks,D251204001L,26
 Cross Rose Embossed Jacquard Dress in Black for Gala Dinners & Wedding Guest Looks,D251204002XS,43
 Cross Rose Embossed Jacquard Dress in Black for Gala Dinners & Wedding Guest Looks,D251204002M,43
@@ -5574,9 +5571,16 @@ Teardrop Sequin Velvet Mini Skirt in Cream,B251211017S,23
 Teardrop Sequin Velvet Mini Skirt in Cream,B251211017M,43
 Teardrop Sequin Velvet Mini Skirt in Chocolate,B251211018S,23
 Teardrop Sequin Velvet Mini Skirt in Chocolate,B251211018M,43
-Turtleneck Batwing Sleeve Crop Cable Knit Sweater in Ivory,T251211023S-M,43
+Teardrop Sequin Velvet Pencil Midi Skirt in Black,B251211019S,23
+Teardrop Sequin Velvet Pencil Midi Skirt in Cream,B251211020S,38
+Teardrop Sequin Velvet Pencil Midi Skirt in Cream,B251211020M,69
+Teardrop Sequin Velvet Pencil Maxi Skirt in Chocolate,B251211021S,43
+Teardrop Sequin Velvet Pencil Maxi Skirt in Chocolate,B251211021M,43
+Turtleneck Batwing Sleeve Crop Cable Knit Sweater in Ivory,T251211023S-M,38
 Faux Fur Cuffs Shawl Collar Wrap Coat in Cream,T251211033S,23
 Faux Fur Cuffs Shawl Collar Wrap Coat in Tan,T251211034M,38
+Faux Fur Cuffs Shawl Collar Wrap Coat in Red,T251211036S,43
+Faux Fur Cuffs Shawl Collar Wrap Coat in Red,T251211036L,43
 Heart Pom-Pom Double Zipper Hand Knit Cardigan in Red,T251211037S-M,43
 Heart Pom-Pom Double Zipper Hand Knit Cardigan in Red,T251211037L-XL,43
 Heart Pom-Pom Double Zipper Hand Knit Cardigan in Cream,T251211038S-M,43
@@ -5608,16 +5612,21 @@ Girly Heart Puff Sleeve Open Front Hand Knit Cardigan in Red,T251216030S-M,43
 Girly Heart Puff Sleeve Open Front Hand Knit Cardigan in Red,T251216030L-XL,43
 Girly Heart Puff Sleeve Open Front Hand Knit Cardigan in Navy,T251216031S-M,38
 3D Layered Disc Embellishment Mesh Midi Skirt in Red,B251218008XS-S,43
+3D Layered Disc Embellishment Mesh Midi Skirt in Red,B251218008M-L,43
 3D Layered Disc Embellishment Mesh Midi Skirt in Black,B251218009XS-S,43
 3D Layered Disc Embellishment Mesh Midi Skirt in Black,B251218009M-L,43
 Cloud-Soft Comfort Fuzzy Knit Pants,B251218010S-M,23
 Effortlessly Chic Elasticized Waist Knit Pants in White,B251218011XS-S,23
 Effortlessly Chic Elasticized Waist Knit Pants in Cream,B251218012M-L,23
+Effortlessly Chic Elasticized Waist Knit Pants in Grey,B251218013M-L,23
 Effortlessly Chic Elasticized Waist Knit Pants in Oatmeal,B251218015XS-S,23
 Effortlessly Chic Elasticized Waist Knit Pants in Oatmeal,B251218015M-L,38
 Effortlessly Chic Elasticized Waist Knit Pants in Navy,B251218016XS-S,23
 Effortlessly Chic Faux-Wrap Knitted Top in Oatmeal,T251218019M-L,43
+Effortlessly Chic Faux-Wrap Knitted Top in Ivory,T251218020M-L,38
+Cozy Ribbed Turtleneck Batwing Cropped Sweater in Ivory,T251218025M-L,23
 Cozy Ribbed Turtleneck Batwing Cropped Sweater in Navy,T251218028M-L,43
+Cozy Ribbed Turtleneck Batwing Cropped Sweater in Black,T251218029XS-S,23
 Cable Cape Knit Two-Piece Sweater Set in Grey,T251218030XS-S,38
 Cable Cape Knit Two-Piece Sweater Set in Grey,T251218030M-L,38
 Elevated Basics Faux Fur Trim Buttoned Coat in Chocolate,T251218033M,23
@@ -5639,6 +5648,7 @@ Rolled Edge Drawstring Hooded Chunky Knit Sweater in Ivory,T251223015S-M,38
 Contrast Ribbed Mock-Neck Knit Top in Cream,T251223016XS-S,38
 Contrast Ribbed Mock-Neck Knit Top in Cream,T251223016M-L,23
 Contrast Ribbed Mock-Neck Knit Top in Black,T251223018XS-S,23
+Lace Spliced Ribbed Texture Knit Midi Skirt in Black for Office Elegance & Coffee Dates,B251223023XS-S,23
 Lace Spliced Ribbed Texture Knit Midi Skirt in Red for Office Elegance & Coffee Dates,B251223024XS-S,23
 Lace Spliced Ribbed Texture Knit Midi Skirt in White for Office Elegance & Coffee Dates,B251223025XS-S,23
 Lace Spliced Ribbed Texture Knit Midi Skirt in White for Office Elegance & Coffee Dates,B251223025M-L,23
@@ -5731,7 +5741,8 @@ Chic Knot Front Satin Maxi Skirt in Blush Pink for Bridal Showers & Tea Parties,
 Chic Knot Front Satin Maxi Skirt in Black for Bridal Showers & Tea Parties,B260116016S,43
 Chic Knot Front Satin Maxi Skirt in Black for Bridal Showers & Tea Parties,B260116016M,112
 Chic Knot Front Satin Maxi Skirt in Black for Bridal Showers & Tea Parties,B260116016XXL,43
-Sparkling Rhinestones Fitted Knit Top in Cream Ivory for Holiday Parties & Festive Occasions,T260120008S-M,43
+Sparkling Rhinestones Fitted Knit Top in Cream Ivory for Holiday Parties & Festive Occasions,T260120008S-M,112
+Sparkling Rhinestones Fitted Knit Top in Peachy Pink for Holiday Parties & Festive Occasions,T260120010S-M,43
 Asymmetrical Lace Inserted Fitted Top in Black for Shopping Trips & Casual Get-Togethers,T250122001L,38
 Asymmetrical Lace Inserted Fitted Top in Chocolate Brown for Shopping Trips & Casual Get-Togethers,T250122002M,23
 Asymmetrical Lace Inserted Fitted Top in Chocolate Brown for Shopping Trips & Casual Get-Togethers,T250122002L,38
@@ -5845,6 +5856,7 @@ Floral-Kissed Button-Down Organza Maxi Dress with Brooch in Black for Romantic R
 High-Waist Structured Wide-Leg Palazzo Pants in Brown for Sunset Walks & Oceanfront Dining,B260203005S,23
 Attention-Grabbing Disc Sequins Mini Bud Skirt in Light Blue for Anniversary Nights & Birthday Celebrations,B260203007S,23
 Attention-Grabbing Disc Sequins Mini Bud Skirt in Light Blue for Anniversary Nights & Birthday Celebrations,B260203007L,23
+Attention-Grabbing Disc Sequins Mini Bud Skirt in Light Apricot for Anniversary Nights & Birthday Celebrations,B260203008M,23
 Luxe Asymmetric Hemline Satin Maxi Skirt in Champagne for Everyday Styling & Dinner Parties,B260203019S,38
 Luxe Asymmetric Hemline Satin Maxi Skirt in Apricot for Everyday Styling & Dinner Parties,B260203020L,23
 Luxe Asymmetric Hemline Satin Maxi Skirt in Black for Everyday Styling & Dinner Parties,B260203021S,23
@@ -5972,7 +5984,6 @@ Allover Lace Scalloped V-Neck Long Sleeve Top in Black for Elegant Evenings & St
 Allover Lace Scalloped V-Neck Long Sleeve Top in Black for Elegant Evenings & Statement Looks,T260307006XL,23
 Allover Lace Scalloped V-Neck Long Sleeve Top in Red for Elegant Evenings & Statement Looks,T260307007S,38
 Allover Lace Scalloped V-Neck Long Sleeve Top in Red for Elegant Evenings & Statement Looks,T260307007M,43
-Allover Lace Scalloped V-Neck Long Sleeve Top in Red for Elegant Evenings & Statement Looks,T260307007L,23
 Allover Lace Scalloped V-Neck Long Sleeve Top in Red for Elegant Evenings & Statement Looks,T260307007XL,38
 Allover Lace Scalloped V-Neck Long Sleeve Top in Navy for Elegant Evenings & Statement Looks,T260307008S,43
 Allover Lace Scalloped V-Neck Long Sleeve Top in Navy for Elegant Evenings & Statement Looks,T260307008M,38
@@ -6088,7 +6099,6 @@ Blissful Floral Beaded Neckline Chiffon Maxi Dress in Army Green for Garden Part
 Blissful Floral Beaded Neckline Chiffon Maxi Dress in Army Green for Garden Parties & Beach Weddings,D260324026L-XL,38
 Blissful Floral Beaded Neckline Chiffon Maxi Dress in Navy for Garden Parties & Beach Weddings,D260324027S-M,38
 Mixture Color Panelled Tulle Maxi Skirt in Brown for Music Festivals & Beachside Celebrations,B260324028L-XL,38
-Mixture Color Panelled Tulle Maxi Skirt in Olive for Music Festivals & Beachside Celebrations,B260324029S-M,23
 Mixture Color Panelled Tulle Maxi Skirt in Olive for Music Festivals & Beachside Celebrations,B260324029L-XL,23
 Mixture Color Panelled Tulle Maxi Skirt in Smoke for Music Festivals & Beachside Celebrations,B260324030S-M,23
 Mixture Color Panelled Tulle Maxi Skirt in Smoke for Music Festivals & Beachside Celebrations,B260324030L-XL,23
@@ -6192,6 +6202,7 @@ Floral Embroidery Mesh Overlay Belt Buttoned Midi Dress in Pink for Afternoon Te
 Floral Embroidery Mesh Overlay Belt Buttoned Midi Dress in Pink for Afternoon Tea & Art Gallery Openings,D260407006M,43
 Floral Embroidery Mesh Overlay Belt Buttoned Midi Dress in Pink for Afternoon Tea & Art Gallery Openings,D260407006L,23
 Floral Embroidery Mesh Overlay Belt Buttoned Midi Dress in Baby Blue for Afternoon Tea & Art Gallery Openings,D260407007XS,23
+Floral Embroidery Mesh Overlay Belt Buttoned Midi Dress in Baby Blue for Afternoon Tea & Art Gallery Openings,D260407007M,23
 Floral Embroidery Mesh Overlay Belt Buttoned Midi Dress in Baby Blue for Afternoon Tea & Art Gallery Openings,D260407007L,43
 Painterly Floral Ruffle Dotted Chiffon Maxi Dress for Afternoon Tea & Sweet Getaways,D260407009S,23
 Regal Peony Print Tie-Waist Sleeveless Maxi Dress in Burgundy for Exclusive Celebrations & Corporate Dinners,D260408003S,69
@@ -6347,6 +6358,7 @@ Seam Detail Front Pockets Wide-Leg Cotton Pants in White for Everyday Wear & Err
 Seam Detail Front Pockets Wide-Leg Cotton Pants in Light Grey for Everyday Wear & Errands,B260507026S,38
 Seam Detail Front Pockets Wide-Leg Cotton Pants in Light Grey for Everyday Wear & Errands,B260507026M,23
 Seam Detail Front Pockets Wide-Leg Cotton Pants in Light Khaki for Everyday Wear & Errands,B260507027M,38
+Cloud-Like Tiered Ruffle Tulle Maxi Skirt in Black for Wedding Guest & Bridal Events,B260507028M-L,23
 Cloud-Like Tiered Ruffle Tulle Maxi Skirt in Cream for Wedding Guest & Bridal Events,B260507029XS-S,38
 Boho Floral Puff Sleeve Top and Belted  Shorts Set in Yellow for Vacation & Weekend Brunch,D260428016S,23
 Boho Floral Puff Sleeve Top and Belted  Shorts Set in Yellow for Vacation & Weekend Brunch,D260428016M,23
@@ -6373,13 +6385,19 @@ Boat Neck Lace Cuffs Cotton Top in Khaki for Beach Getaways & Casual Brunch,T260
 Ruffle Trim Sleeves Tie-Bow Top in Mint for Office Looks & Brunch Outings,T260512002M,43
 3D Floral Applique Beaded Mesh Yoke Pleated Top in Black for Formal Occasions & Holiday Gatherings,T260512004S,23
 3D Floral Applique Beaded Mesh Yoke Pleated Top in Black for Formal Occasions & Holiday Gatherings,T260512004M,38
+3D Floral Applique Beaded Mesh Yoke Pleated Top in Cream for Formal Occasions & Holiday Gatherings,T260512006M,23
 3D Floral Applique Beaded Mesh Yoke Pleated Top in Cream for Formal Occasions & Holiday Gatherings,T260512006L,23
 Tiered Ruffle Sheer Lace Button-Up Top in Black for Music Festivals & Artisan Markets,T260512008S-M,23
 Solid Color Linen-Blend Shirt and Wrap Maxi Skirt Set in Green for City Strolls & Seaside Dinners,D260512013M,23
 V-Neck Bubble Sleeve Embossed Cotton Mini Dress in Cream for Vacation & Casual Outing,D260512016XS-S,23
 V-Neck Bubble Sleeve Embossed Cotton Mini Dress in Blue for Vacation & Casual Outing,D260512017XS-S,23
-Ravishing Sequins Mesh Tulle Midi Skirt in Cream for Evening Outings & Formal Events,B260512020L-XL,293
-Ravishing Sequins Mesh Tulle Midi Skirt in Pink for Evening Outings & Formal Events,B260512021L-XL,46
+Ravishing Sequins Mesh Tulle Midi Skirt in Grey for Evening Outings & Formal Events,B260512019S-M,47
+Ravishing Sequins Mesh Tulle Midi Skirt in Grey for Evening Outings & Formal Events,B260512019L-XL,53
+Ravishing Sequins Mesh Tulle Midi Skirt in Cream for Evening Outings & Formal Events,B260512020L-XL,96
+Ravishing Sequins Mesh Tulle Midi Skirt in Pink for Evening Outings & Formal Events,B260512021S-M,79
+Ravishing Sequins Mesh Tulle Midi Skirt in Pink for Evening Outings & Formal Events,B260512021L-XL,47
+Ravishing Sequins Mesh Tulle Midi Skirt in Black for Evening Outings & Formal Events,B260512022S-M,117
+Ravishing Sequins Mesh Tulle Midi Skirt in Black for Evening Outings & Formal Events,B260512022L-XL,105
 Metal Ring Detail Knit Top and Sash Front Maxi Skirt Set in Black for Tropical Getaways & Resort Dinners,D260514001S-M,43
 Metal Ring Detail Knit Top and Sash Front Maxi Skirt Set in White for Tropical Getaways & Resort Dinners,D260514002S-M,43
 Mock Neck Side Pockets Belted Maxi Dress in White for City Sightseeing & Cafe Hopping,D260514004S,23
@@ -6742,7 +6760,6 @@ Pinstripe Fake Pocket Buttoned Vest and Pants Set for Office Casual & City Brunc
 Two-Tone Striped Cutout Back Cami Maxi Dress in Brown for City Strolls & Coastal Vacations,D260621017S,38
 Two-Tone Striped Cutout Back Cami Maxi Dress in Brown for City Strolls & Coastal Vacations,D260621017XL,23
 Two-Tone Striped Cutout Back Cami Maxi Dress in Blue for City Strolls & Coastal Vacations,D260621018S,38
-Two-Tone Striped Cutout Back Cami Maxi Dress in Blue for City Strolls & Coastal Vacations,D260621018M,23
 Two-Tone Striped Cutout Back Cami Maxi Dress in Blue for City Strolls & Coastal Vacations,D260621018L,23
 Two-Tone Striped Cutout Back Cami Maxi Dress in Blue for City Strolls & Coastal Vacations,D260621018XL,23
 Two-Tone Striped Cutout Back Cami Maxi Dress in Pink for City Strolls & Coastal Vacations,D260621019S,23
@@ -7037,7 +7054,7 @@ Witchy Halloween Jacquard Crew Socks for Seasonal Parties & Casual Strolls,G2607
 Witchy Halloween Jacquard Crew Socks for Seasonal Parties & Casual Strolls,G260727004Oatmeal,23
 Cute Halloween Element Jacquard Crew Socks for Halloween Parties & Trick-or-Treat Events,G260727005Black,23
 Spooky Halloween Jacquard Knee High Socks for Costume Parties & Masquerade Balls,G2607270022-pack socks set,23
-Asymmetric Ruffled Hem Crinkled Tulle Maxi Skirt in Taupe for Daily Office & City Shopping,B260728008M-L,38
+Asymmetric Ruffled Hem Crinkled Tulle Maxi Skirt in Taupe for Daily Office & City Shopping,B260728008M-L,23
 Rhinestone Pearl Embellished Tiered Mesh Maxi Skirt in Light Pink for Birthday Dinner & Bridesmaid Occasion,B260728009M-L,23
 Rhinestone Pearl Embellished Tiered Mesh Maxi Skirt in Dusty Blue for Birthday Dinner & Bridesmaid Occasion,B260728010XS-S,23
 Rhinestone Pearl Embellished Tiered Mesh Maxi Skirt in Brown for Birthday Dinner & Bridesmaid Occasion,B260728012XS-S,23
@@ -7123,7 +7140,6 @@ Bohemian Floral Pleated Chiffon Maxi Dress in Blue for Bohemian Festivals & Outd
 Bohemian Floral Pleated Chiffon Maxi Dress in Blue for Bohemian Festivals & Outdoor Vacations,D260806030M,38
 Bohemian Floral Pleated Chiffon Maxi Dress in Blue for Bohemian Festivals & Outdoor Vacations,D260806030L,43
 Noble Paisley Button-Up Belted Maxi Dress for Bohemian Festivals & Evening Occasions,D260806031XS,38
-Noble Paisley Button-Up Belted Maxi Dress for Bohemian Festivals & Evening Occasions,D260806031L,23
 Asymmetric Ruffled Plaid Chiffon Midi Skirt in Blue for Picnic Outings & Vacation Trips,B260807001XS,38
 V-Neck Collared Belted Sleeveless Top in Brown for Office Commuting & Afternoon Outings,T260807003S-M,43
 V-Neck Collared Belted Sleeveless Top in Linen for Office Commuting & Afternoon Outings,T260807004S-M,43
@@ -7157,7 +7173,7 @@ Luminous Cascading Ruffle Mock Neck Tie-Back Dress in Brown for Theatre Night & 
 Luminous Cascading Ruffle Mock Neck Tie-Back Dress in Brown for Theatre Night & Garden Ceremony,D260811009M,43
 Luminous Cascading Ruffle Mock Neck Tie-Back Dress in Brown for Theatre Night & Garden Ceremony,D260811009XL,23
 Luminous Cascading Ruffle Tie-Waist Sleeveless Dress in Pink for Formal Banquet & Holiday Gathering,D260811010XS,38
-Luminous Cascading Ruffle Tie-Waist Sleeveless Dress in Pink for Formal Banquet & Holiday Gathering,D260811010L,23
+Luminous Cascading Ruffle Tie-Waist Sleeveless Dress in Pink for Formal Banquet & Holiday Gathering,D260811010L,38
 Luminous Cascading Ruffle Tie-Waist Sleeveless Dress in Mint for Formal Banquet & Holiday Gathering,D260811011XS,23
 Luminous Cascading Ruffle Tie-Waist Sleeveless Dress in Navy for Formal Banquet & Holiday Gathering,D260811012XS,23
 Luminous Cascading Ruffle Tie-Waist Sleeveless Dress in Navy for Formal Banquet & Holiday Gathering,D260811012S,43
@@ -7172,9 +7188,11 @@ Luminous Cascading Ruffle Tie-Waist Sleeveless Dress in Sky Blue for Formal Banq
 Rhinestone Straps Button-Up Pleated Midi Dress in Black for Cocktail Gathering & Tea Party,D260811015M,23
 Rhinestone Straps Button-Up Pleated Midi Dress in Cream for Cocktail Gathering & Tea Party,D260811016M,23
 Rhinestone Straps Button-Up Pleated Midi Dress in Hot Pink for Cocktail Gathering & Tea Party,D260811018XS,23
+Polka Dot Puff Sleeve Wrap Midi Dress in Cream for Cocktail Event & Date Night,D260811024S,23
 Polka Dot Puff Sleeve Wrap Midi Dress in Cream for Cocktail Event & Date Night,D260811024M,43
 Polka Dot Puff Sleeve Wrap Midi Dress in Cream for Cocktail Event & Date Night,D260811024L,38
 Polka Dot Puff Sleeve Wrap Midi Dress in Black for Cocktail Event & Date Night,D260811025S,43
+Polka Dot Puff Sleeve Wrap Midi Dress in Black for Cocktail Event & Date Night,D260811025M,43
 Polka Dot Puff Sleeve Wrap Midi Dress in Black for Cocktail Event & Date Night,D260811025XL,38
 Antique Floral Self-Tie V-Neck Mesh Maxi Dress for Garden Party & Date Night,D260811026S,23
 Studded Square Buckle Wavy Belt in Camel for Photoshoots & Music Festival,G260813001ONE-SIZE,38
@@ -7412,7 +7430,6 @@ V-Back Bow Tie Waffle Knit Sweater in Burgundy for Romantic Dates & Elegant Gath
 V-Back Bow Tie Waffle Knit Sweater in Burgundy for Romantic Dates & Elegant Gatherings,T260905016L-XL,38
 V-Back Bow Tie Waffle Knit Sweater in Cream for Romantic Dates & Elegant Gatherings,T260905017S-M,43
 V-Back Bow Tie Waffle Knit Sweater in Cream for Romantic Dates & Elegant Gatherings,T260905017L-XL,43
-Back Bow Detail Puff Sleeve Waffle Knit Sweater in Black for Romantic Dates & Holiday Gatherings,T260905018XS-S,43
 Gentle Open Front Hooded Ribbed Knit Cardigan in Sand for Weekend Brunch & Office Layering,T260907001XS-S,23
 Gentle Open Front Hooded Ribbed Knit Cardigan in Sand for Weekend Brunch & Office Layering,T260907001M-L,43
 V-Neck Batwing Sleeve Pointelle Ribbed Knit Top in Black for Chic Cafes & Afternoon Teas,T260908007XS-S,38
@@ -7449,6 +7466,7 @@ High Waist Panel‑Pleated Maxi Skirt in Caramel for Office Commutes & Afternoon
 Sophisticated Metallic Textured Jacquard Midi Skirt for Evening Dates & Upscale Gatherings,B260910010XS,23
 Perfect in Plaid A-Line Midi Skirt in Teal for Coffee Meetups & Gallery Tours,B260910013XL,43
 Faux Fur Cuffs Turtleneck Cable Knit Sweater in Ivory for Holiday Gatherings & Shopping Trips,T260910014S-M,23
+Faux Fur Cuffs Turtleneck Cable Knit Sweater in Camel for Holiday Gatherings & Shopping Trips,T260910015S-M,23
 Flocked Rose Sheer Mesh Capelet Top for Date Nights & Vintage Tea Parties,T260910016S,23
 Flocked Rose Sheer Mesh Capelet Top for Date Nights & Vintage Tea Parties,T260910016M,23
 Ruffle Tie-Neck Floral Embroidered Crinkled Chiffon Top in Black for City Walks & Casual Outings,T260910017S,23
@@ -7529,6 +7547,7 @@ Dignified Retro Check Box Pleated Midi Skirt for Outdoor Picnics & Coffee Meetup
 Dignified Retro Check Box Pleated Midi Skirt for Outdoor Picnics & Coffee Meetups,B260917010XXL,38
 Shiny Sheen Floral Jacquard A-Line Maxi Skirt in Apricot for Wedding Guest & Cocktail Reception,B260917013S,23
 Shiny Sheen Floral Jacquard A-Line Maxi Skirt in Apricot for Wedding Guest & Cocktail Reception,B260917013L,23
+Shiny Sheen Floral Jacquard A-Line Maxi Skirt in Apricot for Wedding Guest & Cocktail Reception,B260917013XL,23
 Polka Dot Tie-Waist Crop Top in Black for Festive Parties & Outdoor Picnics,T260917014S-M,43
 Lace Applique Neckline Knit Top in Black for Casual Shopping & Park Walks,T260917022XS-S,69
 Lace Applique Neckline Knit Top in Black for Casual Shopping & Park Walks,T260917022M-L,112
@@ -7787,13 +7806,13 @@ Huggable Turtleneck Waffle Knit Sweater in Caramel for Cozy Evenings & Family Ga
 Huggable Turtleneck Waffle Knit Sweater in Olive for Cozy Evenings & Family Gatherings,T261013026XS-S,112
 Huggable Turtleneck Waffle Knit Sweater in Olive for Cozy Evenings & Family Gatherings,T261013026M-L,69
 Flocked Floral Mock Neck Sheer Mesh Top in Black for Jazz Nights & Intimate Gatherings,T261015001XS,23
-Flocked Floral Mock Neck Sheer Mesh Top in Black for Jazz Nights & Intimate Gatherings,T261015001S,34
+Flocked Floral Mock Neck Sheer Mesh Top in Black for Jazz Nights & Intimate Gatherings,T261015001S,33
 Flocked Floral Mock Neck Sheer Mesh Top in Black for Jazz Nights & Intimate Gatherings,T261015001M,43
 Flocked Floral Mock Neck Sheer Mesh Top in Black for Jazz Nights & Intimate Gatherings,T261015001L,24
 Flocked Floral Mock Neck Sheer Mesh Top in Black for Jazz Nights & Intimate Gatherings,T261015001XL,69
 Flocked Floral Mock Neck Sheer Mesh Top in Black for Jazz Nights & Intimate Gatherings,T261015001XXL,23
 Flocked Floral Mock Neck Sheer Mesh Top in Red for Jazz Nights & Intimate Gatherings,T261015003XS,112
-Flocked Floral Mock Neck Sheer Mesh Top in Red for Jazz Nights & Intimate Gatherings,T261015003S,37
+Flocked Floral Mock Neck Sheer Mesh Top in Red for Jazz Nights & Intimate Gatherings,T261015003S,38
 Flocked Floral Mock Neck Sheer Mesh Top in Red for Jazz Nights & Intimate Gatherings,T261015003M,69
 Flocked Floral Mock Neck Sheer Mesh Top in Red for Jazz Nights & Intimate Gatherings,T261015003L,112
 Flocked Floral Mock Neck Sheer Mesh Top in Red for Jazz Nights & Intimate Gatherings,T261015003XL,112
@@ -7825,7 +7844,8 @@ Understated Patch Pocket Button-Up Corduroy Shirt in Green for Casual Office Day
 Season Defined Tie-Waist Double-Breasted Coat in Black for Daily Commuting & Weekend Outing,T261017002M,43
 Season Defined Tie-Waist Double-Breasted Coat in Smoke for Daily Commuting & Weekend Outing,T261017003S,43
 Instant Polished Button Front Side Pocket Coat in Black for City Breaks & Weekend Shopping,T261017006S,38
-Instant Polished Button Front Side Pocket Coat in Black for City Breaks & Weekend Shopping,T261017006M,38
+Instant Polished Button Front Side Pocket Coat in Black for City Breaks & Weekend Shopping,T261017006M,23
+Instant Polished Button Front Side Pocket Coat in Oatmeal for City Breaks & Weekend Shopping,T261017007XS,23
 Instant Polished Button Front Side Pocket Coat in Oatmeal for City Breaks & Weekend Shopping,T261017007M,38
 Instant Polished Button Front Side Pocket Coat in Burgundy for City Breaks & Weekend Shopping,T261017008XS,23
 Instant Polished Button Front Side Pocket Coat in Burgundy for City Breaks & Weekend Shopping,T261017008S,38
@@ -7890,9 +7910,12 @@ Jolly Candy Cane Motifs Knit Sweater and Pants Set for Holiday Baking & Tree Dec
 Cheerful Santa Claus Motifs Knit Sweater and Pants Set for Home Gatherings & Christmas Family Nights,D261024019L-XL,23
 Multicolor Striped Pleated A-Line Midi Skirt for Family Gatherings & Gift Exchanges,B261024022M,43
 Multicolor Striped Pleated A-Line Midi Skirt for Family Gatherings & Gift Exchanges,B261024022XXL,43
+Christmas Tree Fair Isle Knit Sweater in Red for Christmas Family Gathering & Christmas Eve Dinner,T261027001L-XL,69
 Christmas Tree Fair Isle Knit Sweater in Light Pink for Christmas Family Gathering & Christmas Eve Dinner,T261027003S-M,24
 Christmas Tree Fair Isle Knit Sweater in Light Pink for Christmas Family Gathering & Christmas Eve Dinner,T261027003L-XL,43
-Eyelet Ruffle Inset Golden Buttons Knit Sweater in Red for Festive Party & Family Gathering,T261027005L-XL,43
+Eyelet Ruffle Inset Golden Buttons Knit Sweater in Oatmeal for Festive Party & Family Gathering,T261027004L-XL,43
+Eyelet Ruffle Inset Golden Buttons Knit Sweater in Red for Festive Party & Family Gathering,T261027005S-M,43
+Eyelet Ruffle Inset Golden Buttons Knit Sweater in Red for Festive Party & Family Gathering,T261027005L-XL,112
 Shawl Collar Button-Up Knit Cardigan and Mini Skirt Set in Pumpkin for Casual Outings & Coffee Dates,D261027007XS-S,23
 Sleek Stripe Button-Up Knit Cardigan and Shorts Set in Black for Lazy Weekends & Daytime Hangouts,D261027009S-M,43
 Folded Off-Shoulder Puff Sleeve Cable Knit Sweater Dress in Oatmeal for Brunch Dates & Holiday Market,D261027012XS-S,23
@@ -7902,6 +7925,7 @@ Scalloped V-Neck Faux Wrap Lace Maxi Dress in Ivory for Birthday Banquet & Holid
 Scalloped V-Neck Faux Wrap Lace Maxi Dress in Ivory for Birthday Banquet & Holiday Cocktail,D261027019L,43
 Lace Applique Feather Cuffs Knit Midi Dress for Romantic Dates & Birthday Lunches,D261027021M,23
 Lace Applique Feather Cuffs Knit Midi Dress for Romantic Dates & Birthday Lunches,D261027021L,38
+Rhinestone Embellished Balloon Sleeve Belt Midi Dress for Anniversary Dinners & Evening Receptions,D261027022M,23
 Rhinestone Embellished Balloon Sleeve Belt Midi Dress for Anniversary Dinners & Evening Receptions,D261027022L,38
 Lace V-Neck Sequined Velvet Mermaid Maxi Dress in Black for Evening Galas & Formal Receptions,D261027025L,23
 Burnout Floral Side Pocket Chiffon Midi Dress in Dusty Pink for Garden Reception & Art Gallery Opening,D261027027XS,38
@@ -7911,25 +7935,25 @@ Burnout Floral Side Pocket Chiffon Midi Dress in Emerald for Garden Reception & 
 Contrast Double Bow Open Back Ribbed Knit Sweater in Red for Festive Nights & Sweet Celebrations,T251030013XS,55
 Contrast Double Bow Open Back Ribbed Knit Sweater in White,T251030014XS,38
 Ravishing Sequins Mesh Tulle Midi Skirt in Black for Evening Outings & Formal Events,B260512022XXS-XS,69
-Ravishing Sequins Mesh Tulle Midi Skirt in Pink for Evening Outings & Formal Events,B260512021XXS-XS,38
-Ravishing Sequins Mesh Tulle Midi Skirt in Cream for Evening Outings & Formal Events,B260512020XXS-XS,38
+Ravishing Sequins Mesh Tulle Midi Skirt in Pink for Evening Outings & Formal Events,B260512021XXS-XS,32
+Ravishing Sequins Mesh Tulle Midi Skirt in Cream for Evening Outings & Formal Events,B260512020XXS-XS,23
+Ravishing Sequins Mesh Tulle Midi Skirt in Grey for Evening Outings & Formal Events,B260512019XXS-XS,112
 Ravishing Sequins Mesh Tulle Midi Skirt in Dark Green,B231104007XXS-XS,24
 Ravishing Sequins Mesh Tulle Midi Skirt in Red,B231104004XXS-XS,44
 Merry Turtleneck Batwing Sleeve Knit Sweater in Red,T231123023XXS-XS,69
 Merry Turtleneck Batwing Sleeve Knit Sweater in Dark Green,T231123022XXS-XS,69
 Bowknot Brooch Button Up Crop Knit Cardigan in Red,T201231036XXS-XS,43
-Bowknot Brooch Button Up Crop Knit Cardigan in White,T201231035XXS-XS,38
+Bowknot Brooch Button Up Crop Knit Cardigan in White,T201231035XXS-XS,43
 Side Knot Ruched Long-Sleeve Knit Top in Black for Office & Everyday Wear,T240813027XXS-XS,37
 Gilded Glow Sequin Embellished Mesh Tulle Midi Skirt for Weddings & Cocktail Parties,B251025009XXS-XS,31
 Rippling Attraction Panelled Mesh Tulle Skirt in Cream for Brunches & Casual Outings,B240813003XXS-XS,38
 Rippling Attraction Panelled Mesh Tulle Skirt in Black for Brunches & Casual Outings,B240813005XXS-XS,23
 Artisanal Charm Boat Neck Cable Knit Dress,D240822010XXS-XS,49
-Whimsical Flowers Embroidered Mesh Tulle Midi Skirt in Camel for Garden Parties & Bridal Showers,B241008029XXS-XS,112
 Wrap V-Neck Tie-Waist Fuzzy Knit Top in Black,T251107001XXS-XS,112
 Wrap V-Neck Tie-Waist Fuzzy Knit Top in White,T241024007XXS-XS,43
 Snuggly Sweet Tartan Bow Knit Sweater in White,T251111022XXS-XS,23
 Snuggly Sweet Tartan Bow Knit Sweater in Green,T251111023XXS-XS,38
-Flocked Rose Double-Layered Tulle Maxi Skirt in Red for Romantic Dinners & Concert Outings,B260910007XXS-XS,47
+Flocked Rose Double-Layered Tulle Maxi Skirt in Red for Romantic Dinners & Concert Outings,B260910007XXS-XS,48
 Lace Trim Deep V-Neck Camisole and Shorts Set in Baby Blue for Cozy Evenings & Lazy Mornings,D261028001S,23
 Lace Trim Deep V-Neck Camisole and Shorts Set in Pink for Cozy Evenings & Lazy Mornings,D261028002S,23
 Lace Trim Deep V-Neck Camisole and Shorts Set in Pink for Cozy Evenings & Lazy Mornings,D261028002M,43
@@ -8069,7 +8093,7 @@ Button Decor High Waist Corduroy Pencil Midi Skirt for Office Days & Coffee Date
 Button Decor High Waist Corduroy Pencil Midi Skirt for Office Days & Coffee Dates,B261103021L,38
 Tapework Lace Floral Honeycomb Mesh Midi Skirt in Navy for Afternoon Tea & Birthday Lunches,B261103022L-XL,23
 Red Starlight Sequins Plaid Tweed Mini Skirt for Christmas Parties & Cocktail Events,B261103026S,69
-Red Starlight Sequins Plaid Tweed Mini Skirt for Christmas Parties & Cocktail Events,B261103026M,36
+Red Starlight Sequins Plaid Tweed Mini Skirt for Christmas Parties & Cocktail Events,B261103026M,35
 Painterly Floral Jacquard Flare Midi Skirt for Afternoon Tea & Dinner Dates,B261103027XL,43
 Painterly Floral Jacquard Flare Midi Skirt for Afternoon Tea & Dinner Dates,B261103027XXL,43
 3D Cube Pearl Drop Earrings for Celebrations & Brunch Dates,G261104001ONE-SIZE,69
@@ -8132,11 +8156,11 @@ Turtleneck Crisscross Open Back Knit Sweater for Gallery Visits & Afternoon Tea,
 Turtleneck Crisscross Open Back Knit Sweater for Gallery Visits & Afternoon Tea,T261105026L,23
 Nonchalant Tie-Waist Wrap Crop Knit Top in Burgundy for Cafe Dates & Dinner with Friends,T261105027S,39
 Nonchalant Tie-Waist Wrap Crop Knit Top in Burgundy for Cafe Dates & Dinner with Friends,T261105027M,51
-Nonchalant Tie-Waist Wrap Crop Knit Top in Burgundy for Cafe Dates & Dinner with Friends,T261105027L,112
-Nonchalant Tie-Waist Wrap Crop Knit Top in Burgundy for Cafe Dates & Dinner with Friends,T261105027XL,43
+Nonchalant Tie-Waist Wrap Crop Knit Top in Burgundy for Cafe Dates & Dinner with Friends,T261105027L,69
+Nonchalant Tie-Waist Wrap Crop Knit Top in Burgundy for Cafe Dates & Dinner with Friends,T261105027XL,38
 Nonchalant Tie-Waist Wrap Crop Knit Top in Grey for Cafe Dates & Dinner with Friends,T261105028S,38
 Nonchalant Tie-Waist Wrap Crop Knit Top in Grey for Cafe Dates & Dinner with Friends,T261105028M,69
-Nonchalant Tie-Waist Wrap Crop Knit Top in Grey for Cafe Dates & Dinner with Friends,T261105028L,38
+Nonchalant Tie-Waist Wrap Crop Knit Top in Grey for Cafe Dates & Dinner with Friends,T261105028L,23
 Nonchalant Tie-Waist Wrap Crop Knit Top in Grey for Cafe Dates & Dinner with Friends,T261105028XL,43
 Nonchalant Tie-Waist Wrap Crop Knit Top in Brown for Cafe Dates & Dinner with Friends,T261105029S,43
 Nonchalant Tie-Waist Wrap Crop Knit Top in Brown for Cafe Dates & Dinner with Friends,T261105029M,43
@@ -8163,7 +8187,9 @@ Rhinestones Velvet Bowknot Hair Claw in Black for Holiday Banquets & Birthday Ce
 Rhinestones Velvet Bowknot Hair Claw in Red for Holiday Banquets & Birthday Celebrations,G261106002ONE-SIZE,23
 Square Rhinestone Gingham Bowknot Hair Barrette in Red for Christmas Parties & Family Holiday Photos,G261106003ONE-SIZE,38
 Festive Red Plaid Bowknot Hair Barrette for Christmas Parties & Family Holiday Photos,G261106005ONE-SIZE,43
+Lovely Pearl Velvet Bowknot Beret in Black for Holiday Gatherings & Christmas Events,G261106006ONE-SIZE,43
 Lovely Pearl Velvet Bowknot Beret in Ivory for Holiday Gatherings & Christmas Events,G261106007ONE-SIZE,43
+Lovely Pearl Velvet Bowknot Beret in Pink for Holiday Gatherings & Christmas Events,G261106008ONE-SIZE,38
 Lovely Pearl Velvet Bowknot Beret in Red for Holiday Gatherings & Christmas Events,G261106009ONE-SIZE,43
 Delightful Tiny Pearl Bowknot Beret in Red for Holiday Gatherings & Christmas Events,G261106010ONE-SIZE,43
 Delightful Tiny Pearl Bowknot Beret in Green for Holiday Gatherings & Christmas Events,G261106011ONE-SIZE,43
@@ -8219,7 +8245,7 @@ Back-Bow Boat Neck Batwing Sleeve Knit Top in Brown for Coffee Meetups & Weekend
 Back-Bow Boat Neck Batwing Sleeve Knit Top in Smoke for Coffee Meetups & Weekend Outings,T261110005XS-S,112
 Back-Bow Boat Neck Batwing Sleeve Knit Top in Oatmeal for Coffee Meetups & Weekend Outings,T261110006XS-S,112
 Pleated Front Batwing Sleeves Faux Wrap Knit Top in Cream for Lunch Outing & Casual Shopping,T261110008XS-S,119
-Pleated Front Batwing Sleeves Faux Wrap Knit Top in Cream for Lunch Outing & Casual Shopping,T261110008M-L,89
+Pleated Front Batwing Sleeves Faux Wrap Knit Top in Cream for Lunch Outing & Casual Shopping,T261110008M-L,88
 Pleated Front Batwing Sleeves Faux Wrap Knit Top in Black for Lunch Outing & Casual Shopping,T261110009XS-S,32
 Pleated Front Batwing Sleeves Faux Wrap Knit Top in Black for Lunch Outing & Casual Shopping,T261110009M-L,52
 Sculptural Brooch Ruched Off-Shoulder Knit Top in Olive for Anniversary Dinners & Theatre Visits,T261110015M-L,38
@@ -8235,6 +8261,7 @@ Floral Jacquard Tulle Velvet Lining Maxi Skirt in Light Tan for Romantic Dates &
 Ombre Tulle Rhinestone Velvet Lining Maxi Skirt in Black for Holiday Gatherings & Birthday Parties,B261110028XS-S,23
 Ombre Tulle Rhinestone Velvet Lining Maxi Skirt in Olive for Holiday Gatherings & Birthday Parties,B261110029XS-S,23
 Ombre Tulle Rhinestone Velvet Lining Maxi Skirt in Navy for Holiday Gatherings & Birthday Parties,B261110030XS-S,23
+Ombre Tulle Rhinestone Velvet Lining Maxi Skirt in Navy for Holiday Gatherings & Birthday Parties,B261110030M-L,38
 Ombre Tulle Rhinestone Velvet Lining Maxi Skirt in Smoke for Holiday Gatherings & Birthday Parties,B261110031XS-S,23
 Ombre Tulle Rhinestone Velvet Lining Maxi Skirt in Purple for Holiday Gatherings & Birthday Parties,B261110032XS-S,23
 Ombre Tulle Rhinestone Velvet Lining Maxi Skirt in Brown for Holiday Gatherings & Birthday Parties,B261110034M-L,43
@@ -8306,7 +8333,7 @@ Vintage Christmas Argyle Pattern Knit Sweater for Holiday Parties & Indoor Gathe
 Vintage Christmas Argyle Pattern Knit Sweater for Holiday Parties & Indoor Gatherings,T261114009L-XL,43
 Unstudied Argyle Pattern V-Neck Knit Sweater in Olive for Bookstore Browsing & Coffee Dates,T261114010L-XL,38
 Unstudied Argyle Pattern V-Neck Knit Sweater in Grey for Bookstore Browsing & Coffee Dates,T261114012L-XL,23
-Ho Ho Ho Merry Christmas Letter Knit Sweater in Red for Christmas Markets & Gift Exchanges,T261114013L-XL,23
+Ho Ho Ho Merry Christmas Letter Knit Sweater in Red for Christmas Markets & Gift Exchanges,T261114013S-M,23
 Floral Brooch Faux Fur Tie-Waist Cape Coat in Black for Ballet Performances & Dinner Dates,T261114015XS-S,23
 Floral Brooch Faux Fur Tie-Waist Cape Coat in Black for Ballet Performances & Dinner Dates,T261114015M-L,23
 Floral Brooch Faux Fur Tie-Waist Cape Coat in Cream for Ballet Performances & Dinner Dates,T261114016M-L,43
@@ -8319,7 +8346,7 @@ Huggable Turtleneck Waffle Knit Sweater in Black for Cozy Evenings & Family Gath
 Ravishing Sequins Mesh Tulle Midi Skirt in Cream for Evening Outings & Formal Events,B260512020XXL-XXXL,112
 V-Neck Pleated Ruffle Semi-Sheer Chiffon Top in Black for Smart Corporate & Afternoon Tea,T261008007XL,43
 Merry Christmas Tree Motifs Knit Sweater and Pants Set in Oatmeal for Christmas Movie Nights & Fireside Lounging,D261116002XXS-XS,69
-Merry Christmas Tree Motifs Knit Sweater and Pants Set in Oatmeal for Christmas Movie Nights & Fireside Lounging,D261116002S-M,38
+Merry Christmas Tree Motifs Knit Sweater and Pants Set in Oatmeal for Christmas Movie Nights & Fireside Lounging,D261116002S-M,23
 Merry Christmas Tree Motifs Knit Sweater and Pants Set in Oatmeal for Christmas Movie Nights & Fireside Lounging,D261116002L-XL,69
 Soft Turtleneck Fitted Rib Knit Top in Pumpkin for Daily Commutes & Base Layer,T261117002XS-S,23
 Soft Turtleneck Fitted Rib Knit Top in Pumpkin for Daily Commutes & Base Layer,T261117002M-L,23
@@ -8359,6 +8386,10 @@ Paneled Side Pockets A-Line Corduroy Skirt in Cream for Weekend Shopping & Casua
 Paneled Side Pockets A-Line Corduroy Skirt in Cream for Weekend Shopping & Casual Gatherings,B261119006M-L,38
 Paneled Side Pockets A-Line Corduroy Skirt in Dark Green for Weekend Shopping & Casual Gatherings,B261119008XS-S,23
 Paneled Side Pockets A-Line Corduroy Skirt in Pumpkin for Weekend Shopping & Casual Gatherings,B261119009XS-S,23
+Boho Flocked Floral Lattice Tulle Skirt for Afternoon Tea & Art Gallery Visits,B261119010S,69
+Boho Flocked Floral Lattice Tulle Skirt for Afternoon Tea & Art Gallery Visits,B261119010M,112
+Boho Flocked Floral Lattice Tulle Skirt for Afternoon Tea & Art Gallery Visits,B261119010L,43
+Boho Flocked Floral Lattice Tulle Skirt for Afternoon Tea & Art Gallery Visits,B261119010XL,112
 Dazzling Rhinestone Plaid Tulle Maxi Skirt in Burgundy for Christmas Parties & Family Gatherings,B261119011S-M,43
 Dazzling Rhinestone Plaid Tulle Maxi Skirt in Navy for Christmas Parties & Family Gatherings,B261119012S-M,69
 Dazzling Rhinestone Plaid Tulle Maxi Skirt in Navy for Christmas Parties & Family Gatherings,B261119012L-XL,43
@@ -8386,7 +8417,6 @@ Pearl Beaded Applique Drawstring-Waist Knit Cardigan in Taupe for Afternoon Outi
 Pearl Beaded Applique Drawstring-Waist Knit Cardigan in Ivory for Afternoon Outings & Dinner Dates,T261121003S-M,43
 Pearl Beaded Applique Drawstring-Waist Knit Cardigan in Ivory for Afternoon Outings & Dinner Dates,T261121003L-XL,38
 Pearl Beaded Applique Drawstring-Waist Knit Cardigan in Brown for Afternoon Outings & Dinner Dates,T261121004S-M,23
-Napoleon Style Sequins Buttoned Knit Cardigan in Chocolate Brown for Coffee Dates & Office Layering,T261121007S-M,23
 Faux Fur Collar Open Front Rib Knit Cardigan in Taupe for Weekend Outings & Holiday Gatherings,T261121009S-M,23
 Gentle Lavish Button-Up Faux Fur Coat in Smoke for Evening Outings & Holiday Gatherings,T261121011M,43
 Stand Collar Drawstring Hem Zipper Faux Fur Coat in Cream for Weekend Shopping & Outdoor Strolls,T261121012M,38
@@ -8420,13 +8450,14 @@ Tiered Ruffled Faux Suede Mini Skirt in Brown for Brunch Dates & Afternoon Tea,B
 Striped Collared Double-Zip Knit Cardigan in Green for Weekend Strolls & Shopping Trips,T261126013S-M,38
 Striped Collared Double-Zip Knit Cardigan in Green for Weekend Strolls & Shopping Trips,T261126013L-XL,38
 Striped Collared Double-Zip Knit Cardigan in Navy for Weekend Strolls & Shopping Trips,T261126014L-XL,38
-Ruffle Trim V-Neck Button-Up Knit Cardigan in Pink for Picnic Gatherings & Weekend Outings,T261126016L-XL,23
 Ruffle Trim V-Neck Button-Up Knit Cardigan in Grey for Picnic Gatherings & Weekend Outings,T261126019L-XL,23
 3D Bow Argyle Pattern Ruffle Trim Cardigan in Smoke for Valentine's Day Dates & Shopping Trips,T261126020S-M,38
 Checkered Fair Isle Tie-Neck Buttoned Knit Cardigan in Smoke for Holiday Parties & Weekend Outings,T261126023L-XL,23
 Sweet Elegant Tie-Bow Knit Sweater in Camel for Countryside Trips & Friend Gatherings,T261126028XS-S,38
 Sweet Elegant Tie-Bow Knit Sweater in Camel for Countryside Trips & Friend Gatherings,T261126028M-L,23
+Detachable Faux Fur Collar Ribbed Knit Sweater in Red for Holiday Gatherings & Festive Events,T261126029M-L,23
 Detachable Faux Fur Collar Ribbed Knit Sweater in Cream for Holiday Gatherings & Festive Events,T261126030M-L,23
+Detachable Faux Fur Collar Ribbed Knit Sweater in Pink for Holiday Gatherings & Festive Events,T261126031XS-S,23
 Golden Button Trim V-Neck Padded Shoulder Top in Black for City Outings & Chic Office Days,T261126033S,38
 Golden Button Trim V-Neck Padded Shoulder Top in Black for City Outings & Chic Office Days,T261126033M,23
 Golden Button Trim V-Neck Padded Shoulder Top in White for City Outings & Chic Office Days,T261126034S,23
@@ -8450,6 +8481,7 @@ Cozy Relaxed Turtleneck Belted Knit Sweater in Red for Daily Commuting & Weekend
 Cozy Relaxed Turtleneck Belted Knit Sweater in Red for Daily Commuting & Weekend Shopping,T261128011M-L,23
 Cozy Relaxed Turtleneck Belted Knit Sweater in Camel for Daily Commuting & Weekend Shopping,T261128012XS-S,23
 Cozy Relaxed Turtleneck Belted Knit Sweater in Camel for Daily Commuting & Weekend Shopping,T261128012M-L,23
+Pretty Bowknot Buttoned Cable Knit Cardigan in Ivory for Friend Gatherings & Birthday Parties,T261128014S-M,23
 Pretty Bowknot Buttoned Cable Knit Cardigan in Smoke for Friend Gatherings & Birthday Parties,T261128015S-M,38
 Fluffy Gentle Tie-Neck Faux Fur Coat in Chocolate Brown for Vacation Trips & Weekend Outings,T261128020S,38
 Fluffy Gentle Tie-Neck Faux Fur Coat in Chocolate Brown for Vacation Trips & Weekend Outings,T261128020M,38
